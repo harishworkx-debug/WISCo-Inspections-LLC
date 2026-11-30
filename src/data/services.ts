@@ -210,7 +210,7 @@ export const SERVICES: ServiceContent[] = [
       {
         question: 'Is emergency water extraction available on weekends and holidays?',
         answer:
-          'Yes. Water disasters do not observe business hours. We maintain emergency response readiness 24 hours a day, 7 days a week, 365 days a year.',
+          'Yes. Water disasters do not observe standard schedules, and our team is ready to respond promptly to residential water emergencies.',
       },
     ],
     related: ['water-damage-restoration', 'basement-water-damage', 'structural-drying-dehumidification', 'sewage-backup-cleanup'],
