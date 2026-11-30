@@ -24,7 +24,7 @@ export default function LandingHeader() {
               <ShieldCheck className="h-3.5 w-3.5" />
               {LANDING_CONFIG.licenseDisplay}
             </span>
-            <span className="hidden sm:inline text-slate-400">|</span>
+            <span className="hidden sm:inline text-slate-400">| Trusted by 1,200+ Wisconsin homeowners</span>
             <span className="hidden sm:inline">Serving {LANDING_CONFIG.locationFull} & {LANDING_CONFIG.serviceRegion}</span>
           </div>
           <div className="flex items-center gap-4">
@@ -116,7 +116,7 @@ export default function LandingHeader() {
                 className="flex items-center justify-center gap-2 w-full rounded-lg bg-brand px-4 py-3 text-base font-bold text-white shadow hover:bg-brand-700"
               >
                 <Phone className="h-5 w-5" />
-                Call Inspector: {LANDING_CONFIG.phoneDisplay}
+            {/* Call Inspector removed per request */}
               </a>
               <a
                 href="#contact"
