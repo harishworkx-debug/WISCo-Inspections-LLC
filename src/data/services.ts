@@ -106,7 +106,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.heroWaterDamage, alt: 'Residential water damage restoration equipment and drying fans in a flooded home' },
     seoTitle: 'Water Damage Restoration & Mitigation | WISCo Mold & Water Damage',
     metaDescription:
-      'Fast 24/7 water damage restoration and flood mitigation in Wisconsin. Rapid extraction, thermal moisture mapping, and structural drying. Call (608) 642-1112.',
+      'Fast water damage restoration and flood mitigation in Wisconsin. Rapid extraction, thermal moisture mapping, and structural drying. Call (608) 642-1112.',
     summary:
       'Rapid emergency water extraction, thermal imaging moisture tracking, and whole-home structural dehumidification to stop water damage before mold sets in.',
     overview: [
@@ -116,7 +116,7 @@ export const SERVICES: ServiceContent[] = [
     localIntro:
       'From frozen pipe bursts in Janesville to torrential summer storm runoff in Madison, Wisconsin weather constantly threatens residential properties. We respond rapidly across Edgerton and surrounding communities.',
     covers: [
-      '24/7 Emergency response and rapid water extraction with truck-mounted pumps',
+      'Emergency response and rapid water extraction with truck-mounted pumps',
       'Infrared thermal imaging inspection to detect water trapped behind walls and beneath flooring',
       'Strategic structural drying utilizing high-capacity LGR dehumidifiers and axial air movers',
       'Antimicrobial application to prevent bacterial contamination and mold spore germination',
@@ -161,14 +161,14 @@ export const SERVICES: ServiceContent[] = [
     slug: 'emergency-water-extraction',
     name: 'Emergency Water Extraction',
     primaryKeyword: 'Emergency water extraction',
-    supportingKeywords: ['Flood water removal', 'Standing water pumping', '24/7 water extraction service'],
+    supportingKeywords: ['Flood water removal', 'Standing water pumping', 'water extraction service'],
     icon: Waves,
     image: { src: PHOTOS.waterExtraction, alt: 'High powered water extraction pumping standing flood water from a residential basement' },
-    seoTitle: '24/7 Emergency Water Extraction | WISCo Mold & Water Damage',
+    seoTitle: 'Emergency Water Extraction | WISCo Mold & Water Damage',
     metaDescription:
-      '24/7 Emergency water extraction and standing flood water pumping in Wisconsin. Fast arrival for burst pipes and storm floods. Call (608) 642-1112 immediately.',
+      'Emergency water extraction and standing flood water pumping in Wisconsin. Fast arrival for burst pipes and storm floods. Call (608) 642-1112 immediately.',
     summary:
-      'Immediate 24/7 extraction of standing flood water and pipe burst runoff using powerful high-capacity truck-mounted and submersible extraction pumps.',
+      'Immediate extraction of standing flood water and pipe burst runoff using powerful high-capacity truck-mounted and submersible extraction pumps.',
     overview: [
       'When thousands of gallons of water inundate your living space or basement, every minute counts. Standing water puts immense hydrostatic pressure on floors and foundations while soaking upward into walls through capillary action.',
       'Our emergency response team arrives with heavy-duty submersible pumps, ride-on weighted extraction rovers, and truck-mounted vacuum systems capable of removing thousands of gallons per hour, saving your valuable property from total loss.',
@@ -176,7 +176,7 @@ export const SERVICES: ServiceContent[] = [
     localIntro:
       'Standing water in your Edgerton, Stoughton, or Madison property requires immediate action. Call (608) 642-1112 anytime day or night for fast water extraction.',
     covers: [
-      '24/7 emergency dispatch across Rock, Dane, and Jefferson counties',
+      'emergency dispatch across Rock, Dane, and Jefferson counties',
       'Heavy-duty submersible trash pumps for deep basement floodwaters',
       'Weighted surface extraction claws that pull water from carpet pad without tearing carpets',
       'Rapid removal of Category 1 (clean), Category 2 (gray), and Category 3 (black) water',
@@ -283,7 +283,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.basementFlooding, alt: 'Flooded basement restoration showing water extraction and concrete drying equipment' },
     seoTitle: 'Basement Flood Cleanup & Water Damage | WISCo Mold & Water Damage',
     metaDescription:
-      'Emergency flooded basement cleanup in Wisconsin. Sump pump failures, heavy storm seepage, sewage backups, and rapid drying. Call (608) 642-1112 24/7.',
+      'Emergency flooded basement cleanup in Wisconsin. Sump pump failures, heavy storm seepage, sewage backups, and rapid drying. Call (608) 642-1112.',
     summary:
       'Complete flooded basement restoration: fast water extraction, sanitization of concrete and drywall, sump pump failure cleanup, and structural moisture removal.',
     overview: [
@@ -399,7 +399,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.sewageCleanup, alt: 'Specialized biohazard technicians safely cleaning and sanitizing after a residential sewage backup' },
     seoTitle: 'Sewage Backup & Biohazard Cleanup | WISCo Mold & Water Damage',
     metaDescription:
-      'Emergency sewage backup cleanup in Wisconsin. Safe Category 3 black water extraction, hospital-grade disinfection, and odor removal. Call (608) 642-1112 24/7.',
+      'Emergency sewage backup cleanup in Wisconsin. Safe Category 3 black water extraction, hospital-grade disinfection, and odor removal. Call (608) 642-1112.',
     summary:
       'Safe, certified extraction of hazardous Category 3 black water sewage backups, contaminated material disposal, and hospital-grade antimicrobial disinfection.',
     overview: [
@@ -409,7 +409,7 @@ export const SERVICES: ServiceContent[] = [
     localIntro:
       'Municipal sewer line surcharges and tree root blockages can trigger violent toilet or basement floor drain overflows in Edgerton, Janesville, and Madison. Call for emergency biohazard cleanup.',
     covers: [
-      '24/7 rapid response for residential home sewer backups and drain overflows',
+      'rapid response for residential home sewer backups and drain overflows',
       'Full personal protective equipment (PPE) and containment to prevent cross-contamination',
       'Safe extraction and biohazard disposal of sewage water and solids',
       'Removal of non-salvageable materials (drywall, carpet, baseboards, insulation)',
@@ -633,7 +633,7 @@ export const SERVICE_BY_SLUG = SERVICES.reduce<Record<string, ServiceContent>>((
 export const HOME_PROCESS = [
   {
     step: '01',
-    title: '24/7 Rapid Emergency Dispatch',
+    title: 'Rapid Emergency Dispatch',
     description:
       'Call (608) 642-1112 anytime. Our certified restoration technicians mobilize immediately across Southern Wisconsin with emergency water extraction and containment equipment.',
   },

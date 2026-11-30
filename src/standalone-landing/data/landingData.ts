@@ -17,7 +17,7 @@ export const LANDING_CONFIG = {
   phoneHref: 'tel:+16086421112',
   licenseDisplay: 'IICRC Certified & Insured',
   standardsBody: 'IICRC S500 Water Damage & S520 Mold Remediation Standards',
-  hours: '24/7 Emergency Dispatch — Day & Night',
+  hours: 'Emergency Dispatch — Day & Night',
   reviewSummary: {
     rating: '4.9',
     count: '87 verified local homeowner reviews',
@@ -53,7 +53,7 @@ export interface LandingServiceItem {
 export const LANDING_SERVICES: LandingServiceItem[] = [
   {
     id: 'emergency-water-extraction',
-    title: '24/7 Emergency Water Extraction',
+    title: 'Emergency Water Extraction',
     badge: 'Immediate Dispatch',
     shortDesc:
       'High-capacity standing water extraction from flooded basements, living areas, and crawl spaces using truck-mounted vacuum pumps.',
@@ -221,7 +221,7 @@ export const TRUST_PILLARS = [
       'We are strictly dedicated to private residential homeowners (single-family homes, townhouses, and condos). We do NOT accept commercial, retail, or warehouse projects.',
   },
   {
-    title: '24/7 Rapid Emergency Response',
+    title: 'Rapid Emergency Response',
     subtitle: '45–60 Min Response Across Southern WI',
     description:
       'Water damage escalates every hour. Our certified emergency crews arrive promptly with high-power truck-mounted extraction units to stop damage in its tracks.',
@@ -259,7 +259,7 @@ export const LANDING_FAQS = [
   {
     question: 'How fast can your emergency team arrive?',
     answer:
-      'We maintain 24/7 emergency dispatch across Southern Wisconsin, including Edgerton, Janesville, Madison, Beloit, Stoughton, Sun Prairie, Fitchburg, and surrounding communities. Typical on-site arrival is 45 to 60 minutes.',
+      'We maintain emergency dispatch across Southern Wisconsin, including Edgerton, Janesville, Madison, Beloit, Stoughton, Sun Prairie, Fitchburg, and surrounding communities. Typical on-site arrival is 45 to 60 minutes.',
   },
   {
     question: 'How long does structural drying take?',

@@ -22,10 +22,10 @@ export const SERVICE_LOCATIONS: ServiceLocation[] = [
     county: 'Rock / Dane County',
     isPrimary: true,
     intro:
-      'Edgerton is the central headquarters for WISCo Mold & Water Damage. Bordering Lake Koshkonong and the Yahara River, we provide 24/7 emergency water extraction, flood cleanup, certified mold remediation, and moisture mitigation across Edgerton and surrounding lake communities.',
+      'Edgerton is the central headquarters for WISCo Mold & Water Damage. Bordering Lake Koshkonong and the Yahara River, we provide emergency water extraction, flood cleanup, certified mold remediation, and moisture mitigation across Edgerton and surrounding lake communities.',
     primaryKeyword: 'Mold Remediation & Water Damage Edgerton WI',
     contentAngle:
-      'Immediate 24/7 water damage mitigation, basement flood extraction, and certified mold removal for Edgerton homeowners, cottages, and lakefront residences.',
+      'Immediate water damage mitigation, basement flood extraction, and certified mold removal for Edgerton homeowners, cottages, and lakefront residences.',
     housingProfile:
       'Lake Koshkonong waterfront cottages, historic brick residences near downtown Edgerton, and established single-family homes with high seasonal water tables.',
     keyConcerns: [
@@ -48,7 +48,7 @@ export const SERVICE_LOCATIONS: ServiceLocation[] = [
       'Janesville is Rock County’s largest city. Featuring classic historic districts along the Rock River, mid-century ranch homes, and expanding suburban developments, WISCo Mold & Water Damage provides rapid emergency water extraction and certified mold remediation throughout Janesville.',
     primaryKeyword: 'Water Damage Restoration & Mold Remediation Janesville WI',
     contentAngle:
-      '24/7 emergency flood response, residential structural drying, and certified mold eradication for Janesville homeowners and private residences.',
+      'emergency flood response, residential structural drying, and certified mold eradication for Janesville homeowners and private residences.',
     housingProfile:
       'Turn-of-the-century riverfront homes, mid-century ranch subdivisions with finished basements, and modern residential developments subject to storm runoff.',
     keyConcerns: [
@@ -68,7 +68,7 @@ export const SERVICE_LOCATIONS: ServiceLocation[] = [
     county: 'Dane County',
     isPrimary: false,
     intro:
-      'As Wisconsin’s capital city, Greater Madison features a dense mix of vintage craftsman homes, lakeside residences, and multi-story apartment communities. WISCo Mold & Water Damage delivers 24/7 emergency water removal and certified mold remediation across Madison.',
+      'As Wisconsin’s capital city, Greater Madison features a dense mix of vintage craftsman homes, lakeside residences, and multi-story apartment communities. WISCo Mold & Water Damage delivers emergency water removal and certified mold remediation across Madison.',
     primaryKeyword: 'Mold Remediation & Water Damage Madison WI',
     contentAngle:
       'Rapid emergency water extraction, structural drying, and certified toxic mold removal for Madison homeowners, condo owners, and residential properties.',
@@ -91,7 +91,7 @@ export const SERVICE_LOCATIONS: ServiceLocation[] = [
     county: 'Rock County',
     isPrimary: false,
     intro:
-      'Located in southern Rock County along the Illinois border, Beloit features stately historic residences, vibrant neighborhoods along the Rock River, and charming residential streets. We provide 24/7 emergency water extraction and certified mold cleanup throughout Beloit.',
+      'Located in southern Rock County along the Illinois border, Beloit features stately historic residences, vibrant neighborhoods along the Rock River, and charming residential streets. We provide emergency water extraction and certified mold cleanup throughout Beloit.',
     primaryKeyword: 'Water Damage Restoration & Mold Removal Beloit WI',
     contentAngle:
       'Professional water extraction, sewage cleanup, and comprehensive mold remediation for Beloit homeowners and residential properties.',
@@ -137,10 +137,10 @@ export const SERVICE_LOCATIONS: ServiceLocation[] = [
     county: 'Dane County',
     isPrimary: false,
     intro:
-      'One of Dane County’s fastest-growing communities, Sun Prairie features extensive modern housing subdivisions, finished multi-level basements, and historic downtown homes. We provide 24/7 water damage mitigation and certified mold remediation in Sun Prairie.',
+      'One of Dane County’s fastest-growing communities, Sun Prairie features extensive modern housing subdivisions, finished multi-level basements, and historic downtown homes. We provide water damage mitigation and certified mold remediation in Sun Prairie.',
     primaryKeyword: 'Water Damage Restoration & Mold Remediation Sun Prairie WI',
     contentAngle:
-      '24/7 emergency flood drying, water extraction, and certified mold removal for Sun Prairie homeowners and residential communities.',
+      'emergency flood drying, water extraction, and certified mold removal for Sun Prairie homeowners and residential communities.',
     housingProfile:
       'Modern suburban developments with large finished basements, multi-level homes, and surrounding rural agricultural residences.',
     keyConcerns: [
@@ -160,7 +160,7 @@ export const SERVICE_LOCATIONS: ServiceLocation[] = [
     county: 'Dane County',
     isPrimary: false,
     intro:
-      'Bordering Madison’s southern edge, Fitchburg features a mix of suburban neighborhoods, walkout basement homes, and multi-family developments. WISCo Mold & Water Damage responds 24/7 for emergency water extraction and certified mold cleanup in Fitchburg.',
+      'Bordering Madison’s southern edge, Fitchburg features a mix of suburban neighborhoods, walkout basement homes, and multi-family developments. WISCo Mold & Water Damage responds for emergency water extraction and certified mold cleanup in Fitchburg.',
     primaryKeyword: 'Mold Remediation & Water Damage Restoration Fitchburg WI',
     contentAngle:
       'Rapid response water extraction, thermal leak detection, and certified mold removal for Fitchburg homeowners and residential neighborhoods.',
@@ -209,7 +209,7 @@ export const SERVICE_LOCATIONS: ServiceLocation[] = [
       'Located directly south of Edgerton, Milton features established community neighborhoods, historic frame residences, and rural single-family properties. WISCo Mold & Water Damage delivers fast emergency water removal and certified mold remediation throughout Milton.',
     primaryKeyword: 'Mold Remediation & Water Damage Milton WI',
     contentAngle:
-      'Local 24/7 emergency water extraction, crawl space encapsulation, and certified mold removal for Milton homes.',
+      'Local emergency water extraction, crawl space encapsulation, and certified mold removal for Milton homes.',
     housingProfile:
       'Classic mid-century and historic residential properties, rural farmsteads with stone foundations, and quiet single-family subdivisions.',
     keyConcerns: [
@@ -229,10 +229,10 @@ export const SERVICE_LOCATIONS: ServiceLocation[] = [
     county: 'Jefferson County',
     isPrimary: false,
     intro:
-      'Located along the Rock River in Jefferson County, Fort Atkinson features historic riverside neighborhoods, vintage properties, and expanding residential areas. We provide 24/7 emergency water damage restoration and certified mold remediation in Fort Atkinson.',
+      'Located along the Rock River in Jefferson County, Fort Atkinson features historic riverside neighborhoods, vintage properties, and expanding residential areas. We provide emergency water damage restoration and certified mold remediation in Fort Atkinson.',
     primaryKeyword: 'Water Damage Restoration & Mold Remediation Fort Atkinson WI',
     contentAngle:
-      'Fast 24/7 emergency flood pumping, structural drying, and certified toxic mold removal for Fort Atkinson residential properties.',
+      'Fast emergency flood pumping, structural drying, and certified toxic mold removal for Fort Atkinson residential properties.',
     housingProfile:
       'Rock River valley residences, historic downtown neighborhoods, and quiet single-family subdivisions in Jefferson County.',
     keyConcerns: [

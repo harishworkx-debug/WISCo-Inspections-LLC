@@ -27,8 +27,8 @@ import { Link } from '@/lib/router';
 import { usePageMeta } from '@/lib/seo';
 
 const STATS = [
-  { value: '24/7', label: 'Emergency Response', sub: 'Rapid dispatch across Southern WI' },
-  { value: '4.9 ★', label: '87 Verified Reviews', sub: 'Top-rated mold & water mitigation' },
+  { value: 'Rapid', label: 'Emergency Response', sub: 'Fast dispatch across Southern WI' },
+  { value: 'Local', label: 'Wisconsin Owned', sub: 'Edgerton, Janesville & Madison' },
   { value: '100%', label: 'Certified Remediation', sub: 'IICRC-compliant safety standards' },
   { value: 'Direct', label: 'Insurance Billing', sub: 'We work with all major carriers' },
 ];
@@ -36,7 +36,7 @@ const STATS = [
 const VALUE_PILLARS = [
   {
     icon: Waves,
-    title: '24/7 Emergency Water Extraction',
+    title: 'Emergency Water Extraction',
     description:
       'Water damage escalates every minute. Our rapid response crews arrive promptly with truck-mounted vacuum pumps and submersible units to extract standing water before secondary structural damage begins.',
   },
@@ -143,7 +143,7 @@ const EXTENDED_FAQS = [
   {
     question: 'How fast can WISCo respond to an emergency water damage call?',
     answer:
-      'We offer 24/7 emergency dispatch across Southern Wisconsin, including Edgerton, Janesville, Madison, Beloit, Stoughton, Sun Prairie, Fitchburg, and surrounding communities. For active flooding and pipe bursts, our emergency crews mobilize immediately with high-capacity extraction gear.',
+      'We offer emergency dispatch across Southern Wisconsin, including Edgerton, Janesville, Madison, Beloit, Stoughton, Sun Prairie, Fitchburg, and surrounding communities. For active flooding and pipe bursts, our emergency crews mobilize immediately with high-capacity extraction gear.',
   },
   {
     question: 'Does homeowners insurance cover water damage and mold remediation?',
@@ -174,9 +174,9 @@ const EXTENDED_FAQS = [
 
 export default function HomePage() {
   usePageMeta({
-    title: 'WISCo Mold & Water Damage | 24/7 Water Damage Restoration & Mold Remediation Wisconsin',
+    title: 'WISCo Mold & Water Damage | Water Damage Restoration & Mold Remediation Wisconsin',
     description:
-      '24/7 Emergency water extraction, flood damage restoration, and certified mold remediation across Edgerton, Janesville, Madison, and Southern Wisconsin. Call (608) 642-1112 for immediate dispatch.',
+      'Emergency water extraction, flood damage restoration, and certified mold remediation across Edgerton, Janesville, Madison, and Southern Wisconsin. Call (608) 642-1112 for immediate dispatch.',
     path: '/',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -187,7 +187,6 @@ export default function HomePage() {
       url: SITE_URL,
       hasMap: BUSINESS.mapsUrl,
       sameAs: [BUSINESS.mapsUrl],
-      priceRange: '$$',
       address: {
         '@type': 'PostalAddress',
         addressLocality: BUSINESS.addressCity,
@@ -208,23 +207,18 @@ export default function HomePage() {
           closes: '23:59',
         },
       ],
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '87',
-      },
     },
   });
 
   return (
     <>
-      {/* 24/7 Emergency Alert Banner */}
+      {/* Emergency Alert Banner */}
       <div className="bg-red-600 text-white py-2.5 px-4 text-center text-xs sm:text-sm font-extrabold tracking-wide uppercase shadow-md flex items-center justify-center gap-2">
         <span className="relative flex h-3 w-3">
           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
           <span className="relative inline-flex rounded-full h-3 w-3 bg-white"></span>
         </span>
-        <span>24/7 Emergency Water Extraction &amp; Flood Response:</span>
+        <span>Emergency Water Extraction &amp; Flood Response:</span>
         <a href={BUSINESS.phoneHref} className="underline hover:text-amber-200 transition">
           Call (608) 642-1112 Now
         </a>
@@ -262,20 +256,6 @@ export default function HomePage() {
               <MapPin className="h-4 w-4" aria-hidden="true" />
               Edgerton, Janesville, Madison &amp; Southern Wisconsin
             </span>
-            <a
-              href={BUSINESS.mapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-navy/80 px-4 py-2 text-sm font-semibold text-white shadow-sm backdrop-blur-sm transition hover:border-gold hover:bg-navy"
-            >
-              <div className="flex gap-0.5 text-gold">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-3.5 w-3.5 fill-gold text-gold" aria-hidden="true" />
-                ))}
-              </div>
-              <span className="font-bold text-gold-400">4.9 ★</span>
-              <span className="text-white/80">({REVIEWS_OVERVIEW.totalReviews} Verified Customer Reviews)</span>
-            </a>
           </div>
 
           <h1 className="max-w-4xl text-4xl font-bold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
@@ -285,7 +265,7 @@ export default function HomePage() {
           <div className="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-white/90">
             <p>
               When water inundates your home or toxic mold threatens your indoor air quality, every hour matters.
-              <strong className="text-white font-semibold"> WISCo Mold &amp; Water Damage</strong> provides 24/7 emergency water extraction,
+              <strong className="text-white font-semibold"> WISCo Mold &amp; Water Damage</strong> provides emergency water extraction,
               rapid structural drying, and certified mold removal exclusively for Wisconsin homeowners and residential properties.
             </p>
             <p>
@@ -308,7 +288,7 @@ export default function HomePage() {
               Water Damage Restoration Janesville
             </Link>
             <Link to="/emergency-water-extraction-edgerton-wi" className="rounded-full bg-white/10 px-3 py-1 font-medium text-white hover:bg-white/20 transition">
-              24/7 Flood Extraction Edgerton
+              Flood Extraction Edgerton
             </Link>
             <Link to="/basement-water-damage-stoughton-wi" className="rounded-full bg-white/10 px-3 py-1 font-medium text-white hover:bg-white/20 transition">
               Basement Flood Cleanup
@@ -316,7 +296,7 @@ export default function HomePage() {
           </div>
 
           <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
-            <CallButton size="lg" label={`Call (608) 642-1112 - 24/7 Dispatch`} />
+            <CallButton size="lg" label={`Call (608) 642-1112 - Dispatch`} />
             <Link
               to="/services"
               className="inline-flex items-center justify-center rounded-full border-2 border-white/80 px-7 py-4 text-base font-semibold text-white transition hover:bg-white hover:text-navy"
@@ -486,7 +466,7 @@ export default function HomePage() {
               <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-2 text-sm text-slate-700">
                 <div className="flex items-center gap-2 font-bold text-navy">
                   <Clock className="h-4 w-4 text-emerald-600" />
-                  <span>24/7 Emergency Dispatch Available</span>
+                  <span>Emergency Dispatch Available</span>
                 </div>
                 <p className="text-xs text-slate-600">
                   Average response time: 45–60 minutes across Madison, Janesville, Stoughton, Sun Prairie, Beloit, Fitchburg, and Verona.
@@ -538,7 +518,7 @@ export default function HomePage() {
               Rapid Response Service Areas in Southern Wisconsin
             </h2>
             <p className="mt-4 text-lg text-white/80">
-              We provide 24/7 flood extraction and certified mold remediation across 10 primary Southern Wisconsin cities:
+              We provide flood extraction and certified mold remediation across 10 primary Southern Wisconsin cities:
             </p>
           </div>
 
@@ -551,7 +531,7 @@ export default function HomePage() {
               >
                 <div className="font-bold text-white group-hover:text-gold-400 transition">{loc.name}</div>
                 <div className="text-xs text-slate-300 mt-1">{loc.county}</div>
-                <div className="text-[11px] text-emerald-400 mt-2 font-semibold">24/7 Emergency Dispatch</div>
+                <div className="text-[11px] text-emerald-400 mt-2 font-semibold">Emergency Dispatch</div>
               </Link>
             ))}
           </div>
@@ -587,7 +567,7 @@ export default function HomePage() {
           <div className="mt-12 text-center text-sm text-slate-600">
             Have an active water emergency or suspect toxic mold?{' '}
             <a href={BUSINESS.phoneHref} className="font-bold text-brand hover:underline">
-              Call our 24/7 dispatch line directly at {BUSINESS.phoneDisplay}
+              Call our dispatch line directly at {BUSINESS.phoneDisplay}
             </a>
           </div>
         </div>
@@ -596,7 +576,7 @@ export default function HomePage() {
       {/* 9. Strong Contact & Booking Call-to-Action */}
       <CallCtaBand
         heading="Need Immediate Water Extraction or Mold Remediation?"
-        body="Call WISCo Mold & Water Damage at (608) 642-1112 for 24/7 emergency dispatch, insurance guidance, and certified on-site mitigation."
+        body="Call WISCo Mold & Water Damage at (608) 642-1112 for emergency dispatch, insurance guidance, and certified on-site mitigation."
       />
     </>
   );

@@ -8,7 +8,7 @@ type CallCtaBandProps = {
 
 export default function CallCtaBand({
   heading = 'Need Emergency Water Extraction or Mold Remediation?',
-  body = 'Call WISCo Mold & Water Damage, LLC for 24/7 emergency dispatch and certified mitigation.',
+  body = 'Call WISCo Mold & Water Damage, LLC for emergency dispatch and certified mitigation.',
 }: CallCtaBandProps) {
   return (
     <section className="bg-brand text-white">

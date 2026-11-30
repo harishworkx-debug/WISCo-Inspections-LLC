@@ -16,7 +16,7 @@ export default function LandingWhyChooseUs() {
             Why Wisconsin Homeowners Trust Us in {LANDING_CONFIG.locationFull}
           </h2>
           <p className="mt-3 text-base sm:text-lg text-slate-700">
-            24/7 Rapid emergency response, certified IICRC mitigation protocols, and direct homeowners insurance claims billing.
+            Rapid emergency response, certified IICRC mitigation protocols, and direct homeowners insurance claims billing.
           </p>
         </div>
 

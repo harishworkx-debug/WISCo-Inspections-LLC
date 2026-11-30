@@ -7,9 +7,9 @@ import { usePageMeta } from '@/lib/seo';
 
 export default function ContactPage() {
   usePageMeta({
-    title: 'Contact WISCo Mold & Water Damage | 24/7 Emergency Dispatch',
+    title: 'Contact WISCo Mold & Water Damage | Emergency Dispatch',
     description:
-      'Contact WISCo Mold & Water Damage, LLC. Call (608) 642-1112 for 24/7 emergency water extraction, flood damage restoration, and certified mold remediation across Southern Wisconsin.',
+      'Contact WISCo Mold & Water Damage, LLC. Call (608) 642-1112 for emergency water extraction, flood damage restoration, and certified mold remediation across Southern Wisconsin.',
     path: '/contact',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -37,7 +37,7 @@ export default function ContactPage() {
   return (
     <>
       <PageHero
-        eyebrow="24/7 Emergency Dispatch"
+        eyebrow="Emergency Dispatch"
         title="Contact WISCo Mold & Water Damage"
         lead="Phone is the fastest way to reach our emergency crews. Call (608) 642-1112 immediately for standing water, burst pipes, and mold remediation."
       >
@@ -59,7 +59,7 @@ export default function ContactPage() {
                     <a href={BUSINESS.phoneHref} className="text-xl font-bold text-navy transition hover:text-brand">
                       {BUSINESS.phoneDisplay}
                     </a>
-                    <span className="block text-xs font-bold text-red-600 uppercase mt-0.5">24/7 Live Emergency Line</span>
+                    <span className="block text-xs font-bold text-red-600 uppercase mt-0.5">Live Emergency Line</span>
                   </div>
                 </li>
                 <li className="flex gap-4">
@@ -85,7 +85,7 @@ export default function ContactPage() {
                   </span>
                   <div>
                     <p className="text-sm font-semibold text-ink/70">Availability</p>
-                    <p className="text-base font-semibold text-navy">Open 24/7 for Water Emergencies</p>
+                    <p className="text-base font-semibold text-navy">Open for Water Emergencies</p>
                     <p className="text-xs text-ink/75 mt-0.5">Mon–Sat 7:00 AM – 7:00 PM for Mold Consultations</p>
                   </div>
                 </li>

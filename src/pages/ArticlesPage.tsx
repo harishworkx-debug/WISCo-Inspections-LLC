@@ -91,7 +91,7 @@ export default function ArticlesPage() {
 
       <CallCtaBand
         heading="Dealing with Active Water Leaks or Mold?"
-        body="Call WISCo Mold & Water Damage 24/7 at (608) 642-1112 for immediate dispatch across Southern Wisconsin."
+        body="Call WISCo Mold & Water Damage at (608) 642-1112 for immediate dispatch across Southern Wisconsin."
       />
     </>
   );

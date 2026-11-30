@@ -105,7 +105,7 @@ export default function LandingAbout() {
               Emergency Water &amp; Mold Disasters We Resolve Across {LANDING_CONFIG.serviceRegion}
             </h3>
             <p className="text-sm text-slate-700 mt-2">
-              Our 24/7 mitigation teams are specifically trained to handle Southern Wisconsin residential property emergencies:
+              Our mitigation teams are specifically trained to handle Southern Wisconsin residential property emergencies:
             </p>
           </div>
 

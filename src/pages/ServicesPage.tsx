@@ -24,7 +24,7 @@ export default function ServicesPage() {
   usePageMeta({
     title: 'Mold Remediation & Water Damage Services Wisconsin | WISCo',
     description:
-      'Certified mold remediation, 24/7 emergency water extraction, flood damage restoration, structural drying, and crawl space mitigation across Southern Wisconsin. Call (608) 642-1112.',
+      'Certified mold remediation, emergency water extraction, flood damage restoration, structural drying, and crawl space mitigation across Southern Wisconsin. Call (608) 642-1112.',
     path: '/services',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -67,7 +67,7 @@ export default function ServicesPage() {
       <PageHero
         eyebrow="WISCo Restoration Catalog"
         title="Residential Mold Remediation & Water Damage Services"
-        lead="Comprehensive emergency flood water extraction, certified mold abatement, and residential structural drying across South Central Wisconsin. Fast 24/7 dispatch."
+        lead="Comprehensive emergency flood water extraction, certified mold abatement, and residential structural drying across South Central Wisconsin. Fast dispatch."
         image={{ src: PHOTOS.heroWaterDamage, alt: 'Residential water damage restoration and mold remediation equipment' }}
       />
 
@@ -120,7 +120,7 @@ export default function ServicesPage() {
 
       <CallCtaBand
         heading="Need Immediate Emergency Extraction or Mold Inspection?"
-        body="Call WISCo Mold & Water Damage 24/7 at (608) 642-1112 for rapid dispatch across Rock, Dane, and Jefferson counties."
+        body="Call WISCo Mold & Water Damage at (608) 642-1112 for rapid dispatch across Rock, Dane, and Jefferson counties."
       />
     </>
   );

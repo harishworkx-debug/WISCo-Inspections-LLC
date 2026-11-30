@@ -10,7 +10,7 @@ export default function ServiceAreasPage() {
   usePageMeta({
     title: 'Mold & Water Damage Service Areas Wisconsin | WISCo',
     description:
-      '24/7 Emergency water damage restoration and certified mold remediation across 10 South Central Wisconsin communities: Edgerton, Janesville, Madison, Beloit, Stoughton, Sun Prairie, Fitchburg, and Verona. Call (608) 642-1112.',
+      'Emergency water damage restoration and certified mold remediation across 10 South Central Wisconsin communities: Edgerton, Janesville, Madison, Beloit, Stoughton, Sun Prairie, Fitchburg, and Verona. Call (608) 642-1112.',
     path: '/service-areas',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -52,7 +52,7 @@ export default function ServiceAreasPage() {
 
       <PageHero
         eyebrow="Southern Wisconsin Coverage"
-        title="24/7 Water Damage & Mold Remediation Across 10 Communities"
+        title="Water Damage & Mold Remediation Across 10 Communities"
         lead="WISCo Mold & Water Damage is based in Edgerton and actively dispatches emergency mitigation teams throughout Rock, Dane, and Jefferson counties. Select your community below for localized service details and emergency response times."
         image={{ src: PHOTOS.waterExtraction, alt: 'Residential flood restoration and water extraction equipment' }}
       />
@@ -78,7 +78,7 @@ export default function ServiceAreasPage() {
                       <MapPin className="h-4 w-4" /> {location.county}
                     </span>
                     <span className="rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5">
-                      24/7 Emergency Dispatch
+                      Emergency Dispatch
                     </span>
                   </div>
                   <h3 className="mt-3 text-2xl font-bold text-navy group-hover:text-brand transition">
@@ -148,7 +148,7 @@ export default function ServiceAreasPage() {
 
       <CallCtaBand
         heading="Have an Active Water Leak or Flooded Basement?"
-        body="Call WISCo Mold & Water Damage at (608) 642-1112 for 24/7 emergency water extraction and flood cleanup."
+        body="Call WISCo Mold & Water Damage at (608) 642-1112 for emergency water extraction and flood cleanup."
       />
     </>
   );

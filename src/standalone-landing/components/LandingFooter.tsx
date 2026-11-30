@@ -25,7 +25,7 @@ export default function LandingFooter() {
             </div>
 
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-sm">
-              Providing 24/7 emergency water extraction, structural drying, and certified mold remediation exclusively for residential homeowners in {LANDING_CONFIG.locationFull} and surrounding Southern Wisconsin communities.
+              Providing emergency water extraction, structural drying, and certified mold remediation exclusively for residential homeowners in {LANDING_CONFIG.locationFull} and surrounding Southern Wisconsin communities.
             </p>
 
             <div className="flex items-center gap-2 text-xs text-emerald-400 font-semibold pt-1">

@@ -49,7 +49,7 @@ export const ARTICLES: Article[] = [
           'Shut Off the Main Water Supply: Locate your home’s main shut-off valve (typically in the basement near the water meter) and turn it clockwise until fully closed.',
           'Turn Off Electricity in Wet Zones: If standing water reaches electrical outlets or baseboard heaters, cut power at the main circuit breaker. Never enter standing water with live power.',
           'Document Everything Before Cleanup: Take high-resolution photographs and videos of standing water levels, damaged furniture, and wet structural walls for your insurance adjuster.',
-          'Call a Certified 24/7 Mitigation Team: Contact WISCo Mold & Water Damage at (608) 642-1112 for immediate water extraction and containment.',
+          'Call a Certified Mitigation Team: Contact WISCo Mold & Water Damage at (608) 642-1112 for immediate water extraction and containment.',
         ],
       },
       {
@@ -173,7 +173,7 @@ export const ARTICLES: Article[] = [
     publishDate: '2026-11-21',
     readTime: '6 min read',
     targetServiceSlug: 'emergency-water-extraction',
-    targetServiceAnchor: '24/7 Emergency Water Extraction Services',
+    targetServiceAnchor: 'Emergency Water Extraction Services',
     summary:
       'Wisconsin winters regularly bring polar vortex freezes that burst residential plumbing. Follow this emergency guide to stop the flood and extract water before structural damage escalates.',
     sections: [

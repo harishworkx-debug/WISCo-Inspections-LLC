@@ -127,10 +127,10 @@ export default function ArticleDetailPage({ article }: { article: Article }) {
               Need Professional Restoration Assistance?
             </span>
             <h3 className="mt-3 text-2xl font-bold text-white">
-              Get 24/7 Emergency Assistance from WISCo Mold &amp; Water Damage
+              Get Emergency Assistance from WISCo Mold &amp; Water Damage
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-white/80">
-              WISCo Mold &amp; Water Damage provides 24/7 emergency water extraction, residential structural drying,
+              WISCo Mold &amp; Water Damage provides emergency water extraction, residential structural drying,
               and certified mold remediation across Madison, Janesville, Edgerton, and surrounding Southern Wisconsin communities.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
@@ -185,7 +185,7 @@ export default function ArticleDetailPage({ article }: { article: Article }) {
 
       <CallCtaBand
         heading="Have Water Damage or Mold in Your Home?"
-        body={`Call WISCo Mold & Water Damage 24/7 at ${BUSINESS.phoneDisplay} for immediate on-site response and insurance claim support.`}
+        body={`Call WISCo Mold & Water Damage at ${BUSINESS.phoneDisplay} for immediate on-site response and insurance claim support.`}
       />
     </>
   );

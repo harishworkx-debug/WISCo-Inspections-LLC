@@ -42,7 +42,7 @@ export default function LandingHero() {
 
             {/* Natural Description */}
             <p className="text-lg sm:text-xl text-slate-200 leading-relaxed font-normal">
-              24/7 Emergency water extraction, flood cleanup, and certified toxic mold remediation exclusively for homeowners in{' '}
+              Emergency water extraction, flood cleanup, and certified toxic mold remediation exclusively for homeowners in{' '}
               <strong className="text-white font-semibold">{LANDING_CONFIG.locationFull}</strong> and throughout{' '}
               {LANDING_CONFIG.serviceRegion}. Fast on-site arrival, professional structural drying, and direct insurance billing.
             </p>
@@ -55,7 +55,7 @@ export default function LandingHero() {
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="h-4 w-4 text-emerald-400 shrink-0" />
-                <span>24/7 Rapid Emergency Response (45–60 Min)</span>
+                <span>Rapid Emergency Response (45–60 Min)</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="h-4 w-4 text-emerald-400 shrink-0" />
@@ -119,7 +119,7 @@ export default function LandingHero() {
         {/* Stats Strip */}
         <div className="mt-14 pt-8 border-t border-white/10 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div className="p-4 rounded-xl bg-white/5 border border-white/10">
-            <div className="text-2xl sm:text-3xl font-extrabold text-amber-400">24/7</div>
+            <div className="text-2xl sm:text-3xl font-extrabold text-amber-400">Rapid</div>
             <div className="text-xs sm:text-sm font-semibold text-white mt-1">Emergency Dispatch</div>
             <div className="text-[11px] text-slate-300">Southern Wisconsin wide</div>
           </div>
@@ -134,9 +134,9 @@ export default function LandingHero() {
             <div className="text-[11px] text-slate-300">Homeowners exclusively</div>
           </div>
           <div className="p-4 rounded-xl bg-white/5 border border-white/10">
-            <div className="text-2xl sm:text-3xl font-extrabold text-amber-400">4.9 ★</div>
-            <div className="text-xs sm:text-sm font-semibold text-white mt-1">87 Local Reviews</div>
-            <div className="text-[11px] text-slate-300">Top-rated customer service</div>
+            <div className="text-2xl sm:text-3xl font-extrabold text-amber-400">Direct</div>
+            <div className="text-xs sm:text-sm font-semibold text-white mt-1">Insurance Billing</div>
+            <div className="text-[11px] text-slate-300">Xactimate claim support</div>
           </div>
         </div>
       </div>

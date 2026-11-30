@@ -14,8 +14,8 @@ import { LANDING_CONFIG, SERVED_COMMUNITIES } from './data/landingData';
 export default function StandaloneLandingPage() {
   useEffect(() => {
     // Isolated SEO configuration
-    const pageTitle = `${LANDING_CONFIG.nicheTitle} in ${LANDING_CONFIG.locationCity}, ${LANDING_CONFIG.locationState} | 24/7 Emergency Restoration`;
-    const pageDescription = `Certified residential mold remediation and emergency water damage restoration in ${LANDING_CONFIG.locationFull}. 24/7 rapid water extraction, structural drying, and direct insurance billing for Wisconsin homeowners. Call ${LANDING_CONFIG.phoneDisplay}.`;
+    const pageTitle = `${LANDING_CONFIG.nicheTitle} in ${LANDING_CONFIG.locationCity}, ${LANDING_CONFIG.locationState} | Emergency Restoration`;
+    const pageDescription = `Certified residential mold remediation and emergency water damage restoration in ${LANDING_CONFIG.locationFull}. rapid water extraction, structural drying, and direct insurance billing for Wisconsin homeowners. Call ${LANDING_CONFIG.phoneDisplay}.`;
 
     const previousTitle = document.title;
     document.title = pageTitle;
@@ -56,7 +56,6 @@ export default function StandaloneLandingPage() {
       image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952',
       telephone: '+1-608-642-1112',
       url: window.location.origin + '/',
-      priceRange: '$$',
       address: {
         '@type': 'PostalAddress',
         addressLocality: LANDING_CONFIG.locationCity,

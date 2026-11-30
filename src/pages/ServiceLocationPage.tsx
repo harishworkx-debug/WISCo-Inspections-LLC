@@ -34,7 +34,7 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
   const nearbyLocations = SERVICE_LOCATIONS.filter((l) => location.nearbySlugs.includes(l.slug));
 
   const pageTitle = `${service.primaryKeyword} in ${location.name} | ${BUSINESS.name}`;
-  const pageDescription = `Emergency ${service.primaryKeyword.toLowerCase()} in ${location.name}. Fast 24/7 water extraction, structural drying, and certified mold remediation by WISCo. Call ${BUSINESS.phoneDisplay}.`;
+  const pageDescription = `Emergency ${service.primaryKeyword.toLowerCase()} in ${location.name}. Fast water extraction, structural drying, and certified mold remediation by WISCo. Call ${BUSINESS.phoneDisplay}.`;
 
   usePageMeta({
     title: pageTitle,
@@ -71,10 +71,10 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
 
   return (
     <>
-      {/* 24/7 Emergency Header Strip */}
+      {/* Emergency Header Strip */}
       <div className="bg-red-600 text-white py-2 px-4 text-center text-xs font-bold tracking-wide uppercase flex items-center justify-center gap-2">
         <Waves className="h-4 w-4 animate-pulse" />
-        <span>24/7 Water Damage Emergency Dispatch in {location.city}:</span>
+        <span>Water Damage Emergency Dispatch in {location.city}:</span>
         <a href={BUSINESS.phoneHref} className="underline hover:text-amber-200">
           (608) 642-1112
         </a>
@@ -111,7 +111,7 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
         lead={location.contentAngle}
         image={{ src: service.image.src, alt: service.image.alt }}
       >
-        <CallButton size="lg" label={`24/7 Call: ${BUSINESS.phoneDisplay}`} />
+        <CallButton size="lg" label={`Call: ${BUSINESS.phoneDisplay}`} />
         <Link
           to={`/${SERVICES[0].slug}-${location.slug}`}
           className="inline-flex items-center justify-center rounded-full border-2 border-white/80 px-7 py-4 text-base font-semibold text-white transition hover:bg-white hover:text-navy"
@@ -148,7 +148,7 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
               rapid intervention is essential to prevent permanent structural decay and dangerous health hazards.
             </p>
             <p>
-              <strong>WISCo Mold &amp; Water Damage</strong> delivers 24/7 emergency response throughout {location.city} and surrounding communities.
+              <strong>WISCo Mold &amp; Water Damage</strong> delivers emergency response throughout {location.city} and surrounding communities.
               Our crews arrive with truck-mounted water extraction pumps, negative-air containment chambers, high-capacity LGR dehumidifiers,
               and FLIR thermal imaging cameras to restore your residential property quickly and thoroughly.
             </p>
@@ -168,8 +168,8 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
                 <Award className="h-6 w-6 text-navy" />
               </span>
               <div>
-                <p className="font-extrabold text-navy">4.9 ★ Rating</p>
-                <p className="text-xs text-ink/70">87 Verified Local Reviews</p>
+                <p className="font-extrabold text-navy">IICRC Certified Specialists</p>
+                <p className="text-xs text-ink/70">Serving Southern Wisconsin Homeowners</p>
               </div>
             </div>
             <p className="mt-5 text-sm leading-relaxed text-ink/80">
@@ -245,7 +245,7 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
               <div className="pt-2">
                 <a href={BUSINESS.phoneHref} className="inline-flex items-center gap-2 font-bold text-brand hover:underline">
                   <Phone className="h-4 w-4" />
-                  Call (608) 642-1112 for 24/7 Dispatch
+                  Call (608) 642-1112 for Dispatch
                 </a>
               </div>
             </div>
@@ -311,7 +311,7 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
 
       <CallCtaBand
         heading={`Need ${service.name} in ${location.city}?`}
-        body={`Call WISCo Mold & Water Damage 24/7 at ${BUSINESS.phoneDisplay} for immediate on-site response and insurance claim assistance.`}
+        body={`Call WISCo Mold & Water Damage at ${BUSINESS.phoneDisplay} for immediate on-site response and insurance claim assistance.`}
       />
     </>
   );

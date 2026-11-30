@@ -18,14 +18,14 @@ export default function SiteFooter() {
             <span className="text-base font-bold">{BUSINESS.name}</span>
           </Link>
           <p className="max-w-xs text-xs leading-relaxed text-white/75">
-            24/7 Emergency water damage restoration, standing flood water extraction, and certified toxic mold remediation across 10 communities in Rock, Dane, and Jefferson counties.
+            Emergency water damage restoration, standing flood water extraction, and certified toxic mold remediation across 10 communities in Rock, Dane, and Jefferson counties.
           </p>
           <div>
             <a
               href={BUSINESS.phoneHref}
               className="inline-flex items-center gap-2 rounded-full bg-red-600 px-5 py-2.5 text-xs font-bold text-white transition hover:bg-red-500 shadow"
             >
-              24/7 Emergency: {BUSINESS.phoneDisplay}
+              Emergency: {BUSINESS.phoneDisplay}
             </a>
           </div>
           <a
@@ -34,13 +34,7 @@ export default function SiteFooter() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-xs text-white/80 transition hover:text-gold-400"
           >
-            <span className="flex text-gold">
-              {[...Array(5)].map((_, i) => (
-                <Star key={i} className="h-3.5 w-3.5 fill-gold text-gold" aria-hidden="true" />
-              ))}
-            </span>
-            <span className="font-bold text-white">4.9 ★</span>
-            <span>(87 Verified Reviews)</span>
+            <span className="font-bold text-white">Verified Google Business Profile</span>
           </a>
         </div>
 
@@ -98,7 +92,7 @@ export default function SiteFooter() {
             </li>
             <li>
               <Link to="/contact" className={FOOTER_LINK}>
-                Contact &amp; 24/7 Dispatch
+                Contact &amp; Dispatch
               </Link>
             </li>
             <li>
@@ -167,7 +161,7 @@ export default function SiteFooter() {
       <div className="border-t border-white/10 bg-black/20 py-4 px-4 text-center text-xs text-white/70">
         <div className="max-w-5xl mx-auto">
           <p>
-            <strong className="text-white">Residential Homeowners Exclusivity:</strong> WISCo Mold &amp; Water Damage provides 24/7 emergency water extraction, structural drying, and mold remediation exclusively for private residential properties (single-family homes, townhouses, condominiums, and lakefront cottages).
+            <strong className="text-white">Residential Homeowners Exclusivity:</strong> WISCo Mold &amp; Water Damage provides emergency water extraction, structural drying, and mold remediation exclusively for private residential properties (single-family homes, townhouses, condominiums, and lakefront cottages).
           </p>
         </div>
       </div>

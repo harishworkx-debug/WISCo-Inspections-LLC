@@ -9,7 +9,7 @@ import { usePageMeta } from '@/lib/seo';
 const PRINCIPLES = [
   {
     icon: Waves,
-    title: '24/7 Rapid Emergency Response',
+    title: 'Rapid Emergency Response',
     body: 'Water damage accelerates by the hour. We maintain emergency dispatch around the clock across Southern Wisconsin to stop flooding and extract water before structural rot and mold set in.',
   },
   {
@@ -25,7 +25,7 @@ const PRINCIPLES = [
   {
     icon: Zap,
     title: 'Advanced Diagnostic Technology',
-    body: 'From FLIR infrared thermal cameras to high-capacity LGR dehumidifiers and air movers, we use state-of-the-art restoration technology to guarantee complete structural drying.',
+    body: 'From FLIR infrared thermal cameras to high-capacity LGR dehumidifiers and air movers, we use state-of-the-art restoration technology for thorough structural drying.',
   },
 ];
 
@@ -33,7 +33,7 @@ export default function AboutPage() {
   usePageMeta({
     title: 'About WISCo Mold & Water Damage | Certified Restoration Wisconsin',
     description:
-      'Learn about WISCo Mold & Water Damage, LLC led by Phil Jackson. 24/7 emergency water extraction, flood cleanup, and certified mold remediation across Madison, Edgerton, and Janesville.',
+      'Learn about WISCo Mold & Water Damage, LLC led by Phil Jackson. Emergency water extraction, flood cleanup, and certified mold remediation across Madison, Edgerton, and Janesville.',
     path: '/about',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -57,11 +57,6 @@ export default function AboutPage() {
             postalCode: BUSINESS.addressZip,
             addressCountry: 'US',
           },
-          aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue: '4.9',
-            reviewCount: '87',
-          },
         },
       ],
     },
@@ -72,23 +67,10 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About WISCo Mold & Water Damage"
         title="Restoring Wisconsin Homes & Peace of Mind"
-        lead="A dedicated, certified team delivering 24/7 emergency flood water extraction, structural drying, and safe mold remediation across Southern Wisconsin."
+        lead="A dedicated, certified team delivering emergency flood water extraction, structural drying, and safe mold remediation across Southern Wisconsin."
         image={{ src: PHOTOS.waterExtraction, alt: 'Technician managing residential water damage restoration and drying equipment' }}
       >
-        <CallButton size="lg" label="24/7 Emergency Call: (608) 642-1112" />
-        <a
-          href={BUSINESS.mapsUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 rounded-full border-2 border-white/80 px-6 py-4 text-base font-semibold text-white transition hover:bg-white hover:text-navy"
-        >
-          <div className="flex gap-0.5 text-gold">
-            {[...Array(5)].map((_, i) => (
-              <Star key={i} className="h-4 w-4 fill-gold text-gold" aria-hidden="true" />
-            ))}
-          </div>
-          <span>4.9 ★ ({REVIEWS_OVERVIEW.totalReviews} Verified Reviews)</span>
-        </a>
+        <CallButton size="lg" label="Emergency Call: (608) 642-1112" />
       </PageHero>
 
       <section className="bg-white py-20 lg:py-28">
@@ -114,7 +96,7 @@ export default function AboutPage() {
                 </span>
                 <div>
                   <p className="font-bold text-navy">Certified Mold Remediation &amp; Water Restoration Specialist</p>
-                  <p className="text-sm text-ink/70">Top-rated 4.9★ service across Rock, Dane, and Jefferson counties.</p>
+                  <p className="text-sm text-ink/70">Trusted service across Rock, Dane, and Jefferson counties.</p>
                 </div>
               </div>
             </div>
@@ -169,7 +151,7 @@ export default function AboutPage() {
 
       <CallCtaBand
         heading="Facing Water Damage or Suspect Mold Growth?"
-        body="Call WISCo Mold & Water Damage 24/7 at (608) 642-1112 for immediate dispatch and consultation."
+        body="Call WISCo Mold & Water Damage at (608) 642-1112 for immediate dispatch and consultation."
       />
     </>
   );

@@ -9,7 +9,7 @@ export default function MobileCallBar() {
         className="flex w-full items-center justify-center gap-2 rounded-full bg-red-600 px-5 py-3.5 text-base font-bold text-white shadow-md transition active:scale-[0.98]"
       >
         <Phone className="h-5 w-5" aria-hidden="true" />
-        24/7 Emergency: {BUSINESS.phoneDisplay}
+        Emergency: {BUSINESS.phoneDisplay}
       </a>
     </div>
   );
