@@ -1,6 +1,0 @@
-/**
- * 🎛️ ONE-CLICK WEBSITE MODE SWITCHER
- * true  => DIRECT LANDING PAGE AT ROOT "/" (https://domain.com/) - No /landing in URL
- * false => ORIGINAL FULL MULTI-PAGE WEBSITE AT ROOT "/" (WISCo Mold & Water Damage)
- */
-export const USE_LANDING_PAGE_AS_HOME = false;

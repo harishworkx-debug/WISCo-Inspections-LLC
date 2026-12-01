@@ -50,8 +50,6 @@ function renderServiceLocation(path: string) {
 
 function App() {
   const path = usePathname();
-
-  // Standard multi-page site routing wrapped in main SiteLayout
   const StaticPage = STATIC_ROUTES[path];
   const content =
     StaticPage ? <StaticPage /> : renderArticle(path) ?? renderServiceLocation(path) ?? <NotFoundPage />;
@@ -59,4 +57,4 @@ function App() {
   return <SiteLayout>{content}</SiteLayout>;
 }
 
-export default App; 
+export default App;

@@ -1,4 +1,4 @@
-import { Mail, MapPin, Star, Waves } from 'lucide-react';
+import { House, Mail, MapPin, Star } from 'lucide-react';
 import { BUSINESS } from '@/data/business';
 import { PRIMARY_LOCATION, SERVICE_LOCATIONS } from '@/data/locations';
 import { SERVICES } from '@/data/services';
@@ -13,19 +13,19 @@ export default function SiteFooter() {
         <div className="space-y-4">
           <Link to="/" className="flex items-center gap-3">
             <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-gold text-navy">
-              <Waves className="h-6 w-6" aria-hidden="true" />
+              <House className="h-6 w-6" aria-hidden="true" />
             </span>
             <span className="text-base font-bold">{BUSINESS.name}</span>
           </Link>
           <p className="max-w-xs text-xs leading-relaxed text-white/75">
-            Emergency water damage restoration, standing flood water extraction, and certified toxic mold remediation across 10 communities in Rock, Dane, and Jefferson counties.
+            Independent, licensed home inspections, radon testing, and mold assessments across 10 communities in Rock, Dane, and Jefferson counties.
           </p>
           <div>
             <a
               href={BUSINESS.phoneHref}
-              className="inline-flex items-center gap-2 rounded-full bg-red-600 px-5 py-2.5 text-xs font-bold text-white transition hover:bg-red-500 shadow"
+              className="inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-xs font-bold text-navy transition hover:bg-gold-400"
             >
-              Emergency: {BUSINESS.phoneDisplay}
+              Call {BUSINESS.phoneDisplay}
             </a>
           </div>
           <a
@@ -34,13 +34,19 @@ export default function SiteFooter() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-xs text-white/80 transition hover:text-gold-400"
           >
-            <span className="font-bold text-white">Verified Google Business Profile</span>
+            <span className="flex text-gold">
+              {[...Array(5)].map((_, i) => (
+                <Star key={i} className="h-3.5 w-3.5 fill-gold text-gold" aria-hidden="true" />
+              ))}
+            </span>
+            <span className="font-bold text-white">4.9 ★</span>
+            <span>(87 Google Reviews)</span>
           </a>
         </div>
 
-        {/* All 10 Restoration Services */}
+        {/* All 10 Inspection Services */}
         <div>
-          <h2 className="mb-4 text-sm font-bold uppercase tracking-wider text-gold-400">All 10 Restoration Services</h2>
+          <h2 className="mb-4 text-sm font-bold uppercase tracking-wider text-gold-400">All 10 Inspection Services</h2>
           <ul className="space-y-2">
             {SERVICES.map((service) => (
               <li key={service.slug}>
@@ -51,7 +57,7 @@ export default function SiteFooter() {
             ))}
             <li className="pt-1">
               <Link to="/services" className="text-xs font-bold text-gold-400 transition hover:underline">
-                View all restoration services →
+                View service catalog overview →
               </Link>
             </li>
           </ul>
@@ -82,17 +88,17 @@ export default function SiteFooter() {
           <ul className="space-y-2.5 text-xs text-white/75">
             <li>
               <Link to="/about" className={FOOTER_LINK}>
-                About WISCo Mold &amp; Water Damage
+                About Inspector Phil Jackson
               </Link>
             </li>
             <li>
               <Link to="/articles" className={FOOTER_LINK}>
-                Water Damage &amp; Mold Guides
+                Educational Inspection Guides
               </Link>
             </li>
             <li>
               <Link to="/contact" className={FOOTER_LINK}>
-                Contact &amp; Dispatch
+                Contact & Scheduling
               </Link>
             </li>
             <li>
@@ -107,7 +113,7 @@ export default function SiteFooter() {
             </li>
             <li className="flex items-center gap-2">
               <MapPin className="h-4 w-4 text-gold-400 shrink-0" aria-hidden="true" />
-              <span>Edgerton, WI 53534 (Serving Southern WI)</span>
+              <span>Based in Edgerton, serving Southern WI</span>
             </li>
             <li className="flex items-center gap-2">
               <Mail className="h-4 w-4 text-gold-400 shrink-0" aria-hidden="true" />
@@ -119,50 +125,41 @@ export default function SiteFooter() {
         </div>
       </div>
 
-      {/* Sitewide Local Quick-Links Strip */}
+      {/* Sitewide Local Inspection Quick-Links Strip */}
       <div className="border-t border-white/10 bg-navy-950 py-6">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-[11px] font-bold uppercase tracking-wider text-gold-400">
-            Southern Wisconsin Mold &amp; Water Damage Directory:
+            Southern Wisconsin Fast Directory:
           </p>
           <div className="mt-2 flex flex-wrap gap-x-5 gap-y-1.5 text-[11px] text-white/60">
             {SERVICE_LOCATIONS.map((loc) => (
               <Link
+                key={loc.slug}
+                to={`/${SERVICES[0].slug}-${loc.slug}`}
+                className="hover:text-gold-400 transition"
+              >
+                Home Inspection in {loc.city}
+              </Link>
+            ))}
+            {SERVICE_LOCATIONS.map((loc) => (
+              <Link
                 key={`mold-${loc.slug}`}
-                to={`/mold-remediation-${loc.slug}`}
+                to={`/mold-testing-${loc.slug}`}
                 className="hover:text-gold-400 transition"
               >
-                Mold Remediation in {loc.city}
+                Mold Testing in {loc.city}
               </Link>
             ))}
             {SERVICE_LOCATIONS.map((loc) => (
               <Link
-                key={`water-${loc.slug}`}
-                to={`/water-damage-restoration-${loc.slug}`}
+                key={`radon-${loc.slug}`}
+                to={`/radon-testing-${loc.slug}`}
                 className="hover:text-gold-400 transition"
               >
-                Water Damage in {loc.city}
-              </Link>
-            ))}
-            {SERVICE_LOCATIONS.map((loc) => (
-              <Link
-                key={`extract-${loc.slug}`}
-                to={`/emergency-water-extraction-${loc.slug}`}
-                className="hover:text-gold-400 transition"
-              >
-                Water Extraction in {loc.city}
+                Radon Testing in {loc.city}
               </Link>
             ))}
           </div>
-        </div>
-      </div>
-
-      {/* Residential Exclusivity Disclaimer */}
-      <div className="border-t border-white/10 bg-black/20 py-4 px-4 text-center text-xs text-white/70">
-        <div className="max-w-5xl mx-auto">
-          <p>
-            <strong className="text-white">Residential Homeowners Exclusivity:</strong> WISCo Mold &amp; Water Damage provides emergency water extraction, structural drying, and mold remediation exclusively for private residential properties (single-family homes, townhouses, condominiums, and lakefront cottages).
-          </p>
         </div>
       </div>
 
@@ -174,7 +171,7 @@ export default function SiteFooter() {
               Privacy Policy
             </Link>
             <Link to="/terms-and-conditions" className="transition hover:text-gold-400">
-              Terms &amp; Conditions
+              Terms & Conditions
             </Link>
           </div>
         </div>
