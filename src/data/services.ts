@@ -281,12 +281,17 @@ export const SERVICES: ServiceContent[] = [
     slug: 'mold-testing',
     name: 'Mold Testing & Assessment',
     primaryKeyword: 'Mold testing',
-    supportingKeywords: ['Mold inspection', 'Indoor mold testing'],
+    supportingKeywords: [
+      'Mold inspection',
+      'Indoor mold testing',
+      'Black mold testing',
+      'Professional mold inspection',
+    ],
     icon: Droplets,
     image: { src: PHOTOS.wallMoisture, alt: 'Close-up of a weathered wall showing cracks and moisture staining' },
-    seoTitle: 'Mold Testing & Air Sampling | WISCo Inspections, LLC',
+    seoTitle: 'Mold Testing & Professional Mold Inspection | WISCo Inspections, LLC',
     metaDescription:
-      'Professional mold inspection and air quality sampling for moisture concerns, musty odors, and water damage. Call WISCo Inspections at (608) 642-1112.',
+      'Looking for mold testing near you? WISCo Inspections provides professional mold inspection, black mold air spore sampling, and moisture diagnostics in Southern Wisconsin. Call (608) 642-1112.',
     summary:
       'Targeted inspection and laboratory air/surface sampling to identify hidden mold growth, spore concentrations, and moisture causes.',
     overview: [

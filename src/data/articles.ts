@@ -429,6 +429,279 @@ export const ARTICLES: Article[] = [
       },
     ],
   },
+  {
+    slug: 'how-much-does-a-home-inspection-cost-in-madison-wi',
+    mainKeyword: 'home inspection cost Madison WI',
+    publishDate: '2026-12-01',
+    targetServiceAnchor: 'Schedule a Home Inspection in Madison, WI',
+    title: 'How Much Does a Home Inspection Cost in Madison, WI?',
+    metaDescription:
+      'What does a home inspection cost in Madison, WI? Learn how square footage, home age, radon testing, and mold sampling affect pricing. Call (608) 642-1112.',
+    readTime: '4 min read',
+    targetServiceSlug: 'home-inspection',
+    summary:
+      'In Madison and Dane County, home inspection pricing reflects property square footage, construction era, foundation type, and optional environmental testing such as continuous radon monitoring or mold air sampling.',
+    sections: [
+      {
+        heading: 'Factors That Shape Madison Inspection Quotes',
+        paragraphs: [
+          'A 1,400-square-foot ranch on a slab requires less on-site time than a 3,200-square-foot historic craftsman with a walk-up attic, stone basement, and two HVAC zones.',
+          'Bundling 48-hour continuous digital radon testing or targeted mold spore sampling with your standard buyer inspection typically saves money compared to scheduling standalone visits.',
+        ],
+        checklist: [
+          'Total finished and unfinished square footage.',
+          'Age of the home (pre-1960 properties require extra electrical and plumbing scrutiny).',
+          'Foundation style (full basement, crawl space, or multi-level walkout).',
+          'Add-on diagnostics: continuous radon testing or laboratory mold sampling.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How do I get an exact quote for a Madison home?',
+        answer:
+          'Call (608) 642-1112 with the property address or approximate square footage for an upfront, flat-rate quote with no hidden fees.',
+      },
+    ],
+  },
+  {
+    slug: 'what-to-look-for-when-buying-a-home-in-wisconsin',
+    mainKeyword: 'home inspection checklist Wisconsin',
+    publishDate: '2026-12-01',
+    targetServiceAnchor: 'Buyer Home Inspection in Wisconsin',
+    title: 'What Should You Look for When Buying a Home in Wisconsin?',
+    metaDescription:
+      'Essential home inspection checklist for Wisconsin buyers: foundations, freeze-thaw drainage, attics, electrical panels, and radon testing. Call (608) 642-1112.',
+    readTime: '5 min read',
+    targetServiceSlug: 'buyer-home-inspection',
+    summary:
+      'Wisconsin’s four-season climate—from sub-zero winters to heavy spring snowmelt—places unique stress on roofs, foundations, and mechanical systems. Knowing what to watch for protects your investment.',
+    sections: [
+      {
+        heading: 'Top Wisconsin Property Checkpoints',
+        paragraphs: [
+          'During a walkthrough, pay close attention to basement wall alignment, sump pump discharge routing, attic ventilation, and the age of the furnace and water heater.',
+          'An independent buyer home inspection evaluates over 400 accessible checkpoints and delivers a clear digital report within 24 hours.',
+        ],
+        checklist: [
+          'Exterior grading sloping away from foundation walls.',
+          'Active sump pump with check valve and battery backup.',
+          'Properly vented bathroom and kitchen exhaust fans.',
+          'Modern 100A–200A breaker panel with GFCI/AFCI protection.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Should buyers attend the home inspection?',
+        answer:
+          'Yes. Attending the walkthrough lets you see findings firsthand and ask questions about maintenance and shut-off valves.',
+      },
+    ],
+  },
+  {
+    slug: 'mold-testing-vs-mold-remediation',
+    mainKeyword: 'mold testing vs mold remediation',
+    publishDate: '2026-12-01',
+    targetServiceAnchor: 'Schedule Independent Mold Testing',
+    title: "Mold Testing vs. Mold Remediation: What's the Difference?",
+    metaDescription:
+      'Understand the difference between unbiased diagnostic mold testing and physical mold remediation. Learn why independent testing protects Wisconsin homeowners.',
+    readTime: '4 min read',
+    targetServiceSlug: 'mold-testing',
+    summary:
+      'Homeowners often confuse mold testing with mold remediation. One is an unbiased scientific measurement; the other is physical cleanup and demolition.',
+    sections: [
+      {
+        heading: 'Why Diagnostic Independence Matters',
+        paragraphs: [
+          'Mold testing involves visual moisture mapping, pinless moisture meter readings, and accredited laboratory air spore trap or surface swab analysis to determine whether elevated fungal spores are present.',
+          'WISCo Inspections strictly performs diagnostic testing only—we never perform mold removal or remediation. This ensures our lab-backed findings are 100% objective with zero sales conflict.',
+        ],
+        checklist: [
+          'Mold Testing: Identifies spore types, counts, and moisture sources.',
+          'Mold Remediation: Physical containment, HEPA filtration, and material removal by a separate contractor.',
+          'Unbiased Reporting: Gives you verified lab data before paying for costly abatement.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does WISCo Inspections perform mold removal?',
+        answer:
+          'No. We provide objective mold inspection and laboratory testing only, never physical removal or remediation.',
+      },
+    ],
+  },
+  {
+    slug: 'when-to-get-a-mold-test-during-home-purchase',
+    mainKeyword: 'mold testing before buying a house',
+    publishDate: '2026-12-01',
+    targetServiceAnchor: 'Book Pre-Purchase Mold Testing',
+    title: 'When Should You Get a Mold Test During a Home Purchase?',
+    metaDescription:
+      'Should you add mold testing to your home inspection? Learn the warning signs—musty odors, basement dampness, and past leaks—that warrant lab air sampling.',
+    readTime: '4 min read',
+    targetServiceSlug: 'mold-testing',
+    summary:
+      'A standard home inspection checks for visible moisture intrusion, but laboratory air and surface mold testing is a specialized add-on worth scheduling whenever warning signs appear.',
+    sections: [
+      {
+        heading: 'Clear Triggers for Pre-Purchase Mold Testing',
+        paragraphs: [
+          'If a home has been vacant, smells musty in the basement or crawl space, or shows fresh paint over older water stains, air spore sampling provides objective clarity during your inspection contingency.',
+        ],
+        checklist: [
+          'Persistent musty or earthy odors in basements or closets.',
+          'History of roof leaks, ice dams, or sump pump failures.',
+          'Visible efflorescence or high indoor humidity.',
+          'Buyers with asthma, allergies, or respiratory sensitivities.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How long do mold lab results take?',
+        answer:
+          'Accredited microbiology lab reports are typically returned within 2 to 3 business days.',
+      },
+    ],
+  },
+  {
+    slug: 'what-does-a-radon-test-tell-you-wisconsin',
+    mainKeyword: 'radon test Wisconsin home',
+    publishDate: '2026-12-01',
+    targetServiceAnchor: 'Schedule 48-Hour Radon Testing',
+    title: 'What Does a Radon Test Tell You About a Wisconsin Home?',
+    metaDescription:
+      'Learn how 48-hour continuous digital radon testing measures pCi/L levels in Wisconsin homes and what results above the EPA 4.0 pCi/L action limit mean.',
+    readTime: '4 min read',
+    targetServiceSlug: 'radon-testing',
+    summary:
+      'Much of Southern Wisconsin sits in EPA Radon Zone 1. A 48-hour continuous digital radon test reveals whether soil gas is accumulating at unsafe levels inside the lowest livable area.',
+    sections: [
+      {
+        heading: 'Interpreting Your Radon Report',
+        paragraphs: [
+          'Continuous electronic monitors record hourly radon concentrations in picocuries per liter (pCi/L). The EPA recommends mitigation if the average reading is 4.0 pCi/L or higher.',
+          'Because radon levels fluctuate with barometric pressure and HVAC operation, 48-hour continuous monitoring provides far more reliable data than short-term charcoal kits.',
+        ],
+        checklist: [
+          'Under 2.0 pCi/L: Low indoor radon concentration.',
+          '2.0 – 3.9 pCi/L: Moderate; consider retesting or mitigation.',
+          '4.0 pCi/L or higher: EPA action level; mitigation recommended.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can a home with high radon still be purchased safely?',
+        answer:
+          'Yes. Certified radon mitigation contractors can install an active soil depressurization system to lower levels effectively.',
+      },
+    ],
+  },
+  {
+    slug: 'pre-listing-inspection-benefits-wisconsin',
+    mainKeyword: 'pre-listing inspection benefits',
+    publishDate: '2026-12-01',
+    targetServiceAnchor: 'Book a Pre-Listing Inspection',
+    title: 'Should You Get a Pre-Listing Inspection Before Selling Your Home?',
+    metaDescription:
+      'Discover how a seller pre-listing inspection in Southern Wisconsin prevents last-minute buyer renegotiations and helps you close faster.',
+    readTime: '4 min read',
+    targetServiceSlug: 'pre-listing-inspection',
+    summary:
+      'Waiting for a buyer’s inspector to discover roof, electrical, or plumbing defects often leads to rushed repair credits or fallen contracts. A pre-listing inspection puts sellers in control.',
+    sections: [
+      {
+        heading: 'Why Wisconsin Sellers Choose Pre-Listing Inspections',
+        paragraphs: [
+          'Identifying deferred maintenance before listing on the MLS allows you to obtain competitive contractor bids on your own timeline—or price the home transparently from day one.',
+        ],
+        checklist: [
+          'Eliminate surprise deal-killers during buyer contingencies.',
+          'Complete repairs at normal rates instead of rushed closing prices.',
+          'Build buyer confidence with an independent 24-hour digital report.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'When should sellers schedule a pre-listing inspection?',
+        answer:
+          'Ideally 2 to 4 weeks before your target MLS listing date so you have time to address any minor items.',
+      },
+    ],
+  },
+  {
+    slug: 'common-signs-of-moisture-problems-in-basement',
+    mainKeyword: 'basement moisture signs',
+    publishDate: '2026-12-01',
+    targetServiceAnchor: 'Schedule Basement Mold & Moisture Testing',
+    title: 'What Are Common Signs of Moisture Problems in a Basement?',
+    metaDescription:
+      'Spot early signs of basement moisture in Wisconsin homes: efflorescence, musty odors, dampness, and foundation cracks. Schedule an inspection at (608) 642-1112.',
+    readTime: '4 min read',
+    targetServiceSlug: 'mold-testing',
+    summary:
+      'Wisconsin basements face heavy hydrostatic pressure during spring thaws and summer storms. Catching moisture early prevents structural wear and indoor mold growth.',
+    sections: [
+      {
+        heading: 'Warning Signs Every Homeowner Should Watch For',
+        paragraphs: [
+          'White chalky powder (efflorescence) on concrete block, peeling basement paint, rusted furnace bases, and musty odors all point to excess moisture vapor or seepage.',
+        ],
+        checklist: [
+          'White mineral deposits (efflorescence) on masonry walls.',
+          'Musty odors or visible dark spotting on floor joists.',
+          'Standing water near the sump pit or floor drain.',
+          'Flaking paint or damp drywall along lower baseboards.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can a basement have moisture issues without standing water?',
+        answer:
+          'Yes. High relative humidity and vapor transmission through concrete can support mold growth even without visible puddles.',
+      },
+    ],
+  },
+  {
+    slug: 'home-inspection-checklist-for-older-wisconsin-homes',
+    mainKeyword: 'older home inspection Wisconsin',
+    publishDate: '2026-12-01',
+    targetServiceAnchor: 'Schedule an Older Home Inspection',
+    title: 'Home Inspection Checklist for Older Wisconsin Homes',
+    metaDescription:
+      'Buying a pre-1970 home in Madison, Janesville, or Edgerton? Review our older home inspection checklist covering wiring, plumbing, and foundations.',
+    readTime: '5 min read',
+    targetServiceSlug: 'buyer-home-inspection',
+    summary:
+      'Historic and mid-century homes across Southern Wisconsin offer unmatched character, but they also carry legacy materials that require careful evaluation before closing.',
+    sections: [
+      {
+        heading: 'Key Systems in Pre-1970 Properties',
+        paragraphs: [
+          'Older homes frequently contain a mix of updated and legacy components—such as galvanized steel supply pipes, cast-iron drain stacks, ungrounded two-prong outlets, or stone/block foundations.',
+        ],
+        checklist: [
+          'Electrical service amperage, grounding, and legacy knob-and-tube or cloth wiring.',
+          'Galvanized water supply pressure and cast-iron drain corrosion.',
+          'Stone or concrete block foundation mortar condition.',
+          'Attic insulation depth and roof decking ventilation.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do older homes take longer to inspect?',
+        answer:
+          'Often yes—expect 3 to 4 hours for historic or multi-addition homes so every accessible system is thoroughly documented.',
+      },
+    ],
+  },
 ];
 
 export const ARTICLE_BY_SLUG = Object.fromEntries(ARTICLES.map((a) => [a.slug, a]));

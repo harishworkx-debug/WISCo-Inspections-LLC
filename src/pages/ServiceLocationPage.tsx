@@ -47,8 +47,8 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
   // Genuinely nearby cities as specified by location.nearbySlugs
   const nearbyLocations = SERVICE_LOCATIONS.filter((l) => location.nearbySlugs.includes(l.slug));
 
-  const pageTitle = `${service.primaryKeyword} in ${location.name} | ${BUSINESS.name}`;
-  const pageDescription = `Buying or selling in ${location.name}? Schedule ${service.primaryKeyword.toLowerCase()} with WISCo Inspections. Meticulous, unbiased property evaluations by licensed inspector Phil Jackson. Call ${BUSINESS.phoneDisplay}.`;
+  const pageTitle = `${service.name} in ${location.name} | ${BUSINESS.shortName}`;
+  const pageDescription = `Buying or selling in ${location.name}? Schedule ${service.name.toLowerCase()} with WISCo Inspections. Meticulous, unbiased property evaluations by licensed inspector Phil Jackson. Call ${BUSINESS.phoneDisplay}.`;
 
   usePageMeta({
     title: pageTitle,
@@ -112,7 +112,7 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
       {/* Hero Header */}
       <PageHero
         eyebrow={`${location.city}, ${location.stateAbbr} • ${service.primaryKeyword}`}
-        title={`${service.name} in ${location.name}`}
+        title={`Professional ${service.name} in ${location.name}`}
         lead={location.contentAngle}
         image={{ src: service.image.src, alt: service.image.alt }}
       >

@@ -249,9 +249,9 @@ const EXTENDED_FAQS = [
 
 export default function HomePage() {
   usePageMeta({
-    title: 'WISCo Inspections | Professional Home Inspector in Wisconsin',
+    title: 'Home Inspections in Madison, WI | WISCo Inspections',
     description:
-      'Professional home inspection and environmental testing across Madison and South Central Wisconsin. Meticulous 400+ point evaluations by licensed inspector Phil Jackson. Call (608) 642-1112.',
+      'Schedule a professional home inspection in Madison and surrounding Wisconsin communities. Explore buyer inspections, pre-listing inspections, radon testing and mold testing from WISCo Inspections.',
     path: '/',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -316,7 +316,7 @@ export default function HomePage() {
           </div>
 
           <h1 className="max-w-4xl text-4xl font-bold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Professional Home Inspections in Madison &amp; South Central Wisconsin
+            Professional Home Inspection Services in Madison, Wisconsin
           </h1>
 
           <div className="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-white/90">
