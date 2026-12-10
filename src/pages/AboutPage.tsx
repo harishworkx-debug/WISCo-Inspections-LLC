@@ -1,4 +1,4 @@
-import { Award, Eye, ListChecks, MessageCircle, ShieldCheck } from 'lucide-react';
+import { Award, Eye, ListChecks, MessageCircle, ShieldCheck, Star } from 'lucide-react';
 import CallCtaBand from '@/components/CallCtaBand';
 import PageHero from '@/components/PageHero';
 import CallButton from '@/components/CallButton';
@@ -32,7 +32,7 @@ export default function AboutPage() {
   usePageMeta({
     title: 'About Inspector Phil Jackson | WISCo Inspections Wisconsin',
     description:
-      'WISCo Inspections, LLC is a free referral service connecting homeowners with independent local contractors for home inspections, mold removal, water damage restoration, and plumbing across Madison, Edgerton, and Janesville.',
+      'WISCo Inspections, LLC provides professional home inspections, radon testing, mold assessments, and property services across Madison, Edgerton, Janesville, and Southern Wisconsin.',
     path: '/about',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -78,7 +78,12 @@ export default function AboutPage() {
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-full border-2 border-white/80 px-6 py-4 text-base font-semibold text-white transition hover:bg-white hover:text-navy"
         >
-          <span>Free Local Referral Service</span>
+          <div className="flex gap-0.5 text-gold">
+            {[...Array(5)].map((_, i) => (
+              <Star key={i} className="h-4 w-4 fill-gold text-gold" aria-hidden="true" />
+            ))}
+          </div>
+          <span>Licensed Local Home Inspection</span>
         </a>
       </PageHero>
 
@@ -104,7 +109,7 @@ export default function AboutPage() {
                   <Award className="h-6 w-6 text-gold-600" />
                 </span>
                 <div>
-                  <p className="font-bold text-navy">Wisconsin License #3302-106 · Local Contractor Network</p>
+                  <p className="font-bold text-navy">Wisconsin License #3302-106 · Professional Home Inspection</p>
                   <p className="text-sm text-ink/70">Top-rated independent home inspector adhering to InterNACHI standards.</p>
                 </div>
               </div>

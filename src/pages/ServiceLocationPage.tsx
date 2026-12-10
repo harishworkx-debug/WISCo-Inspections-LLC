@@ -174,13 +174,13 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
                 <Award className="h-6 w-6 text-navy" />
               </span>
               <div>
-                <p className="font-extrabold text-navy">Free Referral Service</p>
-                <p className="text-xs text-ink/70">Independent Local Contractors</p>
+                <p className="font-extrabold text-navy">Licensed Home Inspector</p>
+                <p className="text-xs text-ink/70">Thorough, Objective Inspections</p>
               </div>
             </div>
             <p className="mt-5 text-sm leading-relaxed text-ink/80">
               Inspector <strong>Phil Jackson</strong> is state-licensed in Wisconsin (WI License #3302-106). We operate on a strict
-              full-service standard: <strong>we provide both thorough inspections and complete mold remediation, water damage restoration, and plumbing solutions</strong>, ensuring you have one trusted team from diagnosis to resolution.
+              professional standard: <strong>we provide thorough inspections, testing, and property services</strong>, giving you clear findings and practical next steps from diagnosis to resolution.
               and solely focused on your peace of mind.
             </p>
             <CallButton variant="navy" size="lg" className="mt-6 w-full" label={`Call Phil at ${BUSINESS.phoneDisplay}`} />

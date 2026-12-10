@@ -12,6 +12,7 @@ import {
   MapPin,
   ShieldAlert,
   ShieldCheck,
+  Star,
   Thermometer,
   UserCheck,
   Wrench,
@@ -23,24 +24,24 @@ import FaqList from '@/components/FaqList';
 import ServiceCard from '@/components/ServiceCard';
 import { BUSINESS, PHOTOS, SITE_URL } from '@/data/business';
 import { SERVICE_LOCATIONS } from '@/data/locations';
-import { REAL_REVIEWS } from '@/data/reviews';
+import { REAL_REVIEWS, REVIEWS_OVERVIEW } from '@/data/reviews';
 import { HOME_PROCESS, SERVICES } from '@/data/services';
 import { Link } from '@/lib/router';
 import { usePageMeta } from '@/lib/seo';
 
 const STATS = [
-  { value: 'Free', label: 'Referral Service', sub: 'Connect with local contractors' },
+  { value: 'Licensed', label: 'Home Inspector', sub: 'Professional Wisconsin inspections' },
   { value: '400+', label: 'Checkpoints Covered', sub: 'Thorough system review' },
   { value: '24-Hr', label: 'Fast Response', sub: 'Prompt local scheduling' },
-  { value: '100%', label: 'Independent Network', sub: 'Local Wisconsin providers' },
+  { value: '400+', label: 'Inspection Points', sub: 'Thorough property review' },
 ];
 
 const VALUE_PILLARS = [
   {
     icon: ShieldCheck,
-    title: 'Free Local Contractor Matching',
+    title: 'Professional Home Inspection',
     description:
-      'This site is a free referral service that connects Wisconsin homeowners with independent local contractors for home inspections, mold removal, water damage restoration, and plumbing services.',
+      'WISCo Inspections provides professional home inspections, radon testing, mold assessments, and property services for Wisconsin homeowners.',
   },
   {
     icon: Thermometer,
@@ -299,8 +300,13 @@ export default function HomePage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-navy/80 px-4 py-2 text-sm font-semibold text-white shadow-sm backdrop-blur-sm transition hover:border-gold hover:bg-navy"
             >
-              <span className="font-bold text-gold-400">Free Referral Service</span>
-              <span className="text-white/80">· Independent Local Contractors</span>
+              <div className="flex gap-0.5 text-gold">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="h-3.5 w-3.5 fill-gold text-gold" aria-hidden="true" />
+                ))}
+              </div>
+              <span className="font-bold text-gold-400">Licensed Home Inspector</span>
+              <span className="text-white/80">· Thorough, Objective Inspections</span>
             </a>
           </div>
 
@@ -483,15 +489,14 @@ export default function HomePage() {
               </p>
               <p className="mt-3 text-base leading-relaxed text-ink/75">
                 With hundreds of residential inspections, mold remediation projects, and water damage restorations
-                handled by independent local contractors across Madison,
-                Edgerton, Janesville, and surrounding communities, my priority is to provide thorough, objective evaluations
+                completed across Madison, Edgerton, Janesville, and surrounding communities, my priority is to provide thorough, objective evaluations
                 and clear explanations you can actually understand and use.
               </p>
 
               <div className="mt-6 space-y-3">
                 <div className="flex items-center gap-3 text-sm text-navy">
                   <CheckCircle2 className="h-5 w-5 text-brand shrink-0" aria-hidden="true" />
-                  <span><strong>Independent &amp; Objective:</strong> Zero repair conflicts, remediation, or contractor upsells.</span>
+                  <span><strong>Independent &amp; Objective:</strong> Clear findings without repair upsells or conflicts of interest.</span>
                 </div>
                 <div className="flex items-center gap-3 text-sm text-navy">
                   <CheckCircle2 className="h-5 w-5 text-brand shrink-0" aria-hidden="true" />
@@ -530,8 +535,8 @@ export default function HomePage() {
                     <Award className="h-6 w-6" aria-hidden="true" />
                   </span>
                   <div>
-                    <p className="font-extrabold text-navy">Free Referral Service</p>
-                    <p className="text-xs text-ink/70">Independent Local Contractors</p>
+                    <p className="font-extrabold text-navy">Licensed Home Inspector</p>
+                    <p className="text-xs text-ink/70">Thorough, Objective Inspections</p>
                   </div>
                 </div>
               </div>
@@ -563,7 +568,7 @@ export default function HomePage() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border-2 border-brand bg-white px-5 py-2.5 text-sm font-bold text-brand shadow-sm transition hover:bg-brand hover:text-white"
               >
-                Read More Reviews on Google <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                Read All {REVIEWS_OVERVIEW.totalReviews} Reviews on Google <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
               <a
                 href={BUSINESS.mapsUrl}
@@ -574,6 +579,20 @@ export default function HomePage() {
                 Write a Review
               </a>
             </div>
+          </div>
+
+          {/* Popular Google Review Topics */}
+          <div className="mt-8 flex flex-wrap items-center gap-2 border-y border-navy-100 py-4">
+            <span className="text-xs font-bold uppercase tracking-wider text-ink/60">Frequently Mentioned:</span>
+            {REVIEWS_OVERVIEW.topics.map((t) => (
+              <span
+                key={t.label}
+                className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-xs font-semibold text-navy shadow-xs border border-navy-100"
+              >
+                <span>{t.label}</span>
+                <span className="rounded-full bg-navy/10 px-1.5 py-0.5 text-[10px] text-ink/70">{t.count}</span>
+              </span>
+            ))}
           </div>
 
           <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -590,13 +609,22 @@ export default function HomePage() {
                       </div>
                       <div>
                         <p className="font-bold text-navy leading-tight">{r.author}</p>
-                        <p className="text-xs text-ink/60">Verified Customer</p>
+                        <p className="text-xs text-ink/60">
+                          {r.isLocalGuide && <span className="font-semibold text-amber-700">Local Guide · </span>}
+                          {r.reviewCountText || 'Verified Review'}
+                        </p>
                       </div>
                     </div>
                     <span className="text-xs text-ink/50">{r.timeAgo}</span>
                   </div>
 
-                  <p className="mt-4 text-sm leading-relaxed text-ink/80">"{r.quote}"</p>
+                  <div className="mt-4 flex gap-1 text-gold">
+                    {[...Array(r.rating)].map((_, i) => (
+                      <Star key={i} className="h-4 w-4 fill-gold text-gold" aria-hidden="true" />
+                    ))}
+                  </div>
+
+                  <p className="mt-3 text-sm leading-relaxed text-ink/80">"{r.quote}"</p>
                 </div>
 
                 <div className="mt-6 border-t border-navy-100 pt-3">

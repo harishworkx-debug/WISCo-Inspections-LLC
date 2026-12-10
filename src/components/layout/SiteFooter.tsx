@@ -34,7 +34,7 @@ export default function SiteFooter() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-xs text-white/80 transition hover:text-gold-400"
           >
-            <span>Free Local Contractor Referral Service · Southern Wisconsin</span>
+            <span>Professional Home Inspections · Southern Wisconsin</span>
           </a>
         </div>
 
@@ -154,20 +154,6 @@ export default function SiteFooter() {
               </Link>
             ))}
           </div>
-        </div>
-      </div>
-
-      <div className="border-t border-white/10 bg-navy-900/50">
-        <div className="mx-auto max-w-7xl px-4 py-5 text-xs leading-relaxed text-white/70 sm:px-6 lg:px-8">
-          <p className="font-semibold text-white/85">Important Referral Service Notice:</p>
-          <p className="mt-1">
-            This website is a free referral service that connects homeowners with local contractors. All contractors in
-            our network are independent service providers and are not employees, partners, or agents of this site. This
-            site does not warrant, endorse, or guarantee any work performed by any contractor. Homeowners are solely
-            responsible for verifying that any contractor they choose to hire holds active, valid licensing and
-            insurance. Any individuals shown in photographs or videos on this website are actors or models and are not
-            listed contractors.
-          </p>
         </div>
       </div>
 
