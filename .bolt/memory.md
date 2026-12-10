@@ -7,7 +7,7 @@
 
 ## Brand personality & voice
 
-- Compliance-sensitive: no star-rating, review-count, or similar rating claims anywhere (UI or code), since the site doesn't perform the work.
+- Compliance-sensitive: no star-rating, review-count, or similar rating claims anywhere (UI, code, or metadata), since the site doesn't perform the work.
 - Referral-service framing throughout, including meta description.
 
 ## Visual design & UX direction
@@ -18,11 +18,13 @@
 
 ## Decisions, constraints & rationale
 
-- Removed all rating/review-count claims (4.9, 87 Google Reviews, star rows, per-reviewer counts, "Read All 87 Reviews" button) from header, homepage, About page, and data — required before the site can be relisted/approved.
+- Removed all rating/review-count claims (4.9, 87 Google Reviews, star rows, per-reviewer counts, "Read All 87 Reviews" button) from header, homepage, About page, and data — required before the site could be relisted/approved.
 - Referral-service footer (five points) already live site-wide; preserved as-is.
-- Build verified passing after removals.
+- Both fixes verified live (reviewer check at 2:07 AM CT confirmed page text, footer, and meta description).
+- Final sweep completed: no rating figures, star rows, or review-count claims remain in pages, code, or initial-load document. Structured data on each page contains only business name, phone, address, and map links — no rating markup for search engines. Remaining "review" wording is ordinary text (quotes without numbers/stars, phrases like "review the findings"), which is compliant.
+- Site is considered ready for approval; no further changes planned.
 
 ## Open questions & assumptions
 
-- Awaiting re-review of the live site to confirm both fixes satisfy the reviewer.
-- Assumed no structured data / schema rating markup remains — worth a final check on any SEO snippets.
+- None currently — both reviewer-requested fixes are live and the final sweep found nothing outstanding.
+- On any future SEO work, keep verifying no rating/review schema is reintroduced.
