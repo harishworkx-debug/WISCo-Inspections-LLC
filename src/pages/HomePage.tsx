@@ -316,13 +316,14 @@ export default function HomePage() {
           </div>
 
           <h1 className="max-w-4xl text-4xl font-bold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Professional Home Inspection Services in Madison, Wisconsin
+            WISCo Inspections, Mold Removal, Water Damage &amp; Plumbing in Madison, Wisconsin
           </h1>
 
           <div className="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-white/90">
             <p>
-              WISCo Inspections helps homebuyers and homeowners understand the condition of their properties through
-              professional home inspection services across Madison and surrounding South Central Wisconsin communities.
+              WISCo Inspections, LLC provides complete home inspections, mold removal &amp; remediation, water damage
+              restoration, and residential plumbing services across Madison and surrounding South Central Wisconsin
+              communities.
             </p>
             <p>
               Whether you are purchasing an existing home, preparing to sell your property, or looking for additional
