@@ -180,7 +180,7 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
             </div>
             <p className="mt-5 text-sm leading-relaxed text-ink/80">
               Inspector <strong>Phil Jackson</strong> is state-licensed in Wisconsin (WI License #3302-106). We operate on a strict
-              independent standard: <strong>we never perform repair or remediation work</strong>, ensuring our findings are 100% objective
+              full-service standard: <strong>we provide both thorough inspections and complete mold remediation, water damage restoration, and plumbing solutions</strong>, ensuring you have one trusted team from diagnosis to resolution.
               and solely focused on your peace of mind.
             </p>
             <CallButton variant="navy" size="lg" className="mt-6 w-full" label={`Call Phil at ${BUSINESS.phoneDisplay}`} />

@@ -12,6 +12,9 @@ const services = [
   'electrical-inspection',
   'thermal-imaging-inspection',
   'warranty-inspection',
+  'mold-remediation',
+  'water-damage-restoration',
+  'plumbing-services',
 ];
 
 const locations = [
@@ -38,6 +41,14 @@ const articles = [
   'home-inspection-vs-appraisal',
   'when-should-you-schedule-new-construction-inspection',
   'what-is-an-11-month-warranty-inspection',
+  'how-much-does-a-home-inspection-cost-in-madison-wi',
+  'what-to-look-for-when-buying-a-home-in-wisconsin',
+  'mold-testing-vs-mold-remediation',
+  'when-to-get-a-mold-test-during-home-purchase',
+  'what-does-a-radon-test-tell-you-wisconsin',
+  'pre-listing-inspection-benefits-wisconsin',
+  'common-signs-of-moisture-problems-in-basement',
+  'home-inspection-checklist-for-older-wisconsin-homes',
 ];
 
 const staticPages = [

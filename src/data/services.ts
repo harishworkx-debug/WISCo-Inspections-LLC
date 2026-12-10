@@ -319,7 +319,7 @@ export const SERVICES: ServiceContent[] = [
     ],
     limitations: [
       'Air sampling measures airborne spores at the moment of collection; hidden growth inside sealed wall cavities without air paths may not show elevated airborne counts.',
-      'WISCo Inspections provides objective diagnostic testing only and does not perform mold remediation, guaranteeing unbiased results.',
+      'WISCo Inspections provides both objective diagnostic mold testing and full physical mold removal & remediation if elevated mold is discovered.',
     ],
     faqs: [
       {
@@ -340,7 +340,7 @@ export const SERVICES: ServiceContent[] = [
       {
         question: 'Does WISCo Inspections perform mold removal or remediation?',
         answer:
-          'No. To maintain complete diagnostic independence and eliminate any conflict of interest, WISCo Inspections strictly performs objective inspection, moisture mapping, and accredited laboratory air/surface testing. We never perform physical mold removal, remediation, or repairs. Our unbiased reports provide clear, verified documentation that homeowners can hand directly to an independent remediation contractor if abatement is needed.',
+          'Yes! WISCo Inspections, LLC provides both objective mold testing/inspection and complete physical mold removal & remediation—including containment, HEPA air scrubbing, safe spore removal, and moisture source correction.',
       },
     ],
     related: ['home-inspection', 'radon-testing', 'basement-crawl-space-inspection', 'thermal-imaging-inspection'],
@@ -637,6 +637,153 @@ export const SERVICES: ServiceContent[] = [
       },
     ],
     related: ['home-inspection', 'radon-testing', 'attic-roof-inspection', 'thermal-imaging-inspection'],
+  },
+  {
+    slug: 'mold-remediation',
+    name: 'Mold Removal & Remediation',
+    primaryKeyword: 'Mold removal & remediation',
+    supportingKeywords: ['Mold removal', 'Mold remediation', 'Black mold removal', 'Mold abatement'],
+    icon: ShieldCheck,
+    image: { src: PHOTOS.moldSpores, alt: 'Mold remediation and safe containment treatment in Wisconsin' },
+    seoTitle: 'Mold Removal & Remediation in Wisconsin | WISCo Inspections, LLC',
+    metaDescription:
+      'Complete mold removal and remediation services in Southern Wisconsin. Safe containment, HEPA air filtration, and structural drying by WISCo Inspections, LLC. Call (608) 642-1112.',
+    summary:
+      'Full-service physical mold removal, containment, HEPA air scrubbing, and anti-microbial treatment to safely eliminate indoor mold growth.',
+    overview: [
+      'When mold growth is confirmed in your basement, attic, crawl space, or living areas, fast and proper physical remediation is essential to protect indoor air quality and structural framing.',
+      'WISCo Inspections, LLC handles the entire process—from initial moisture mapping and lab testing to containment setup, HEPA air scrubbing, safe material removal, and preventative treatment.',
+    ],
+    localIntro:
+      'Need reliable mold removal or remediation in Edgerton, Madison, Janesville, or Southern Wisconsin? Call WISCo Inspections, LLC at (608) 642-1112 for prompt assessment and remediation.',
+    covers: [
+      'Physical containment barriers and negative air pressure setup',
+      'HEPA air scrubbing and spore filtration',
+      'Safe removal of mold-damaged drywall, insulation, and porous materials',
+      'HEPA vacuuming and anti-microbial surface treatment of framing',
+      'Moisture source identification and drying to prevent regrowth',
+    ],
+    whoNeedsIt: [
+      'Homeowners with visible black mold or musty basement/attic growth',
+      'Properties recovering from roof leaks, pipe bursts, or basement flooding',
+      'Buyers or sellers needing certified mold abatement before closing',
+    ],
+    whatToExpect: [
+      'Thorough inspection of affected areas and moisture sources',
+      'Contained, dust-controlled removal following industry remediation protocols',
+      'Post-remediation verification to confirm clean air and dry materials',
+    ],
+    limitations: [
+      'Remediation scope depends on the extent of affected materials and underlying water intrusion.',
+      'Addressing the root moisture source (plumbing leak, drainage, or ventilation) is required to prevent future regrowth.',
+    ],
+    faqs: [
+      {
+        question: 'How long does mold remediation take?',
+        answer:
+          'Most residential mold removal projects take 1 to 3 days depending on the size of the affected area and drying requirements.',
+      },
+      {
+        question: 'Do you fix the water leak or moisture issue causing the mold?',
+        answer:
+          'Yes. Because we also provide water damage restoration and plumbing services, we can address both the mold and its underlying moisture source.',
+      },
+    ],
+    related: ['mold-testing', 'water-damage-restoration', 'plumbing-services', 'basement-crawl-space-inspection'],
+  },
+  {
+    slug: 'water-damage-restoration',
+    name: 'Water Damage Restoration',
+    primaryKeyword: 'Water damage restoration',
+    supportingKeywords: ['Water extraction', 'Flood cleanup', 'Structural drying', 'Basement water removal'],
+    icon: Droplets,
+    image: { src: PHOTOS.basement, alt: 'Basement water damage restoration and structural drying' },
+    seoTitle: 'Water Damage Restoration & Extraction | WISCo Inspections, LLC',
+    metaDescription:
+      'Fast water damage restoration, emergency water extraction, and structural drying in Southern Wisconsin. Prevent mold and structural damage. Call (608) 642-1112.',
+    summary:
+      'Rapid water extraction, commercial dehumidification, and structural drying for flooded basements, burst pipes, and storm water intrusion.',
+    overview: [
+      'Standing water and saturated building materials can trigger mold growth within 24 to 48 hours. Immediate extraction and controlled structural drying are critical.',
+      'WISCo Inspections, LLC provides complete water damage restoration—removing standing water, drying subfloors and wall cavities, and monitoring moisture levels until your home is dry.',
+    ],
+    localIntro:
+      'Dealing with a flooded basement, sump pump failure, or burst pipe in Southern Wisconsin? Call WISCo Inspections, LLC at (608) 642-1112 for fast water damage restoration.',
+    covers: [
+      'Emergency standing water extraction and wet-vac removal',
+      'High-velocity air movers and commercial dehumidifier placement',
+      'Thermal imaging and moisture meter tracking behind walls and under floors',
+      'Sanitizing and deodorizing affected surfaces',
+      'Safe removal of unsalvageable wet carpet pad or drywall',
+    ],
+    whoNeedsIt: [
+      'Homeowners experiencing basement flooding or sump pump backups',
+      'Properties with burst pipes, water heater leaks, or appliance overflows',
+      'Homes affected by roof leaks, ice dams, or heavy storm seepage',
+    ],
+    whatToExpect: [
+      'Rapid moisture assessment using thermal cameras and meters',
+      'Immediate water extraction and drying equipment setup',
+      'Daily moisture monitoring until framing reaches safe dry standards',
+    ],
+    limitations: [
+      'Drying timelines depend on material porosity, humidity, and how long water sat before extraction.',
+    ],
+    faqs: [
+      {
+        question: 'How quickly should water damage be dried?',
+        answer:
+          'Within 24 to 48 hours. Fast extraction and dehumidification are the best way to prevent secondary mold growth and wood rot.',
+      },
+    ],
+    related: ['plumbing-services', 'mold-remediation', 'basement-crawl-space-inspection', 'mold-testing'],
+  },
+  {
+    slug: 'plumbing-services',
+    name: 'Plumbing & Leak Repair',
+    primaryKeyword: 'Plumbing services',
+    supportingKeywords: ['Plumber', 'Leak repair', 'Sump pump repair', 'Pipe repair'],
+    icon: ClipboardCheck,
+    image: { src: PHOTOS.doorframe, alt: 'Residential plumbing and leak repair services in Wisconsin' },
+    seoTitle: 'Plumbing & Leak Repair Services in Wisconsin | WISCo Inspections, LLC',
+    metaDescription:
+      'Reliable residential plumbing, leak detection, pipe repair, and sump pump services in Edgerton, Madison, Janesville & Southern WI. Call WISCo Inspections at (608) 642-1112.',
+    summary:
+      'Residential plumbing diagnostics, leak repair, pipe replacement, sump pump installation, and water heater service to keep your home dry and safe.',
+    overview: [
+      'Hidden plumbing leaks and failing sump pumps are among the leading causes of basement flooding, water damage, and indoor mold growth in Wisconsin homes.',
+      'WISCo Inspections, LLC provides dependable residential plumbing services—from locating and repairing active supply or drain leaks to servicing sump pumps and fixtures.',
+    ],
+    localIntro:
+      'Need a trusted plumber for leak repair, sump pump service, or pipe replacement in Edgerton, Madison, or Janesville? Call WISCo Inspections, LLC at (608) 642-1112.',
+    covers: [
+      'Water supply line and drain pipe leak detection and repair',
+      'Sump pump, check valve, and battery-backup installation & service',
+      'Faucet, toilet, sink, and shower valve repairs',
+      'Water heater diagnostics, replacement, and pressure relief checks',
+      'Freeze-damaged pipe repair and shut-off valve upgrades',
+    ],
+    whoNeedsIt: [
+      'Homeowners with active pipe leaks, dripping fixtures, or low water pressure',
+      'Properties needing reliable sump pump protection before spring thaws',
+      'Homeowners fixing plumbing issues found during a property inspection',
+    ],
+    whatToExpect: [
+      'Clear diagnosis of the plumbing issue and upfront repair options',
+      'Clean, code-compliant workmanship using durable materials',
+      'Pressure and leak testing after completion',
+    ],
+    limitations: [
+      'Major municipal sewer main excavations are evaluated on a case-by-case basis.',
+    ],
+    faqs: [
+      {
+        question: 'Can you fix plumbing leaks that are causing mold or water damage?',
+        answer:
+          'Yes. We handle the plumbing repair, water extraction/drying, and mold remediation together so you only need one trusted team.',
+      },
+    ],
+    related: ['water-damage-restoration', 'mold-remediation', 'home-inspection', 'basement-crawl-space-inspection'],
   },
 ];
 

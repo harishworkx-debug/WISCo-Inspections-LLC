@@ -68,7 +68,7 @@ export default function ServicesPage() {
       <PageHero
         eyebrow="WISCo Inspection Services"
         title="Professional Home Inspection & Testing Services"
-        lead="Comprehensive, unbiased property evaluations and diagnostic testing across South Central Wisconsin. Focused strictly on objective inspection—never repair, remediation, or mitigation."
+        lead="Comprehensive home inspections, radon & mold testing, mold removal & remediation, water damage restoration, and residential plumbing across South Central Wisconsin."
         image={{ src: PHOTOS.outdoorInspector, alt: 'Home inspector with a clipboard performing an outdoor property inspection' }}
       />
 

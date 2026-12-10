@@ -39,9 +39,9 @@ const STATS = [
 const VALUE_PILLARS = [
   {
     icon: ShieldCheck,
-    title: '100% Unbiased & Independent',
+    title: 'Inspection + Full Remediation & Plumbing',
     description:
-      'We do not offer repair, remodeling, or remediation services. Because we never profit from fixing issues, our evaluations are completely honest, objective, and solely focused on your best interest.',
+      'From 400+ point home inspections and lab mold/radon testing to complete mold removal, water damage restoration, and plumbing repair—one trusted Wisconsin team handles it all.',
   },
   {
     icon: Thermometer,
@@ -228,7 +228,7 @@ const EXTENDED_FAQS = [
   {
     question: 'What are the signs of hidden mold in a Wisconsin home, and do you remove it?',
     answer:
-      'Common warning signs include persistent musty or earthy odors, visible discoloration or staining along drywall and baseboards, white powdery efflorescence on basement masonry, peeling paint, or past history of roof, plumbing, or ice dam leaks. Our mold service combines moisture meter diagnostics with accredited laboratory air spore trap and swab sampling. Please note: WISCo Inspections strictly provides independent diagnostic testing only—we never perform physical mold removal or remediation, guaranteeing 100% unbiased findings.',
+      'Common warning signs include persistent musty or earthy odors, visible discoloration or staining along drywall and baseboards, white powdery efflorescence on basement masonry, peeling paint, or past history of roof, plumbing, or ice dam leaks. WISCo Inspections, LLC provides both diagnostic mold testing (moisture mapping + lab sampling) and complete physical mold removal, water damage restoration, and plumbing leak repair.',
   },
   {
     question: 'What is involved in a home inspection for older houses in Wisconsin?',
@@ -249,9 +249,9 @@ const EXTENDED_FAQS = [
 
 export default function HomePage() {
   usePageMeta({
-    title: 'Home Inspections in Madison, WI | WISCo Inspections',
+    title: 'WISCo Inspections, LLC | Home Inspections, Mold Remediation, Water Damage & Plumbing',
     description:
-      'Schedule a professional home inspection in Madison and surrounding Wisconsin communities. Explore buyer inspections, pre-listing inspections, radon testing and mold testing from WISCo Inspections.',
+      'WISCo Inspections, LLC provides professional home inspections, mold removal & remediation, water damage restoration, plumbing repair, and radon testing across Madison and Southern Wisconsin. Call (608) 642-1112.',
     path: '/',
     jsonLd: {
       '@context': 'https://schema.org',
