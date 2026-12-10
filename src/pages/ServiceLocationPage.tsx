@@ -174,8 +174,8 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
                 <Award className="h-6 w-6 text-navy" />
               </span>
               <div>
-                <p className="font-extrabold text-navy">4.9 ★ Rating</p>
-                <p className="text-xs text-ink/70">87 Verified Client Reviews</p>
+                <p className="font-extrabold text-navy">Free Referral Service</p>
+                <p className="text-xs text-ink/70">Independent Local Contractors</p>
               </div>
             </div>
             <p className="mt-5 text-sm leading-relaxed text-ink/80">

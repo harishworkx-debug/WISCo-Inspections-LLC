@@ -30,18 +30,18 @@ import { Link } from '@/lib/router';
 import { usePageMeta } from '@/lib/seo';
 
 const STATS = [
-  { value: '4.9 ★', label: '87 Google Reviews', sub: 'Top-rated Wisconsin inspector' },
-  { value: '400+', label: 'Checkpoints Evaluated', sub: 'Thorough system review' },
-  { value: '24-Hr', label: 'Report Turnaround', sub: 'Fast digital delivery' },
-  { value: '100%', label: 'Independent & Unbiased', sub: 'Zero repair conflict' },
+  { value: 'Free', label: 'Referral Service', sub: 'Connect with local contractors' },
+  { value: '400+', label: 'Checkpoints Covered', sub: 'Thorough system review' },
+  { value: '24-Hr', label: 'Fast Response', sub: 'Prompt local scheduling' },
+  { value: '100%', label: 'Independent Network', sub: 'Local Wisconsin providers' },
 ];
 
 const VALUE_PILLARS = [
   {
     icon: ShieldCheck,
-    title: 'Inspection + Full Remediation & Plumbing',
+    title: 'Free Local Contractor Matching',
     description:
-      'From 400+ point home inspections and lab mold/radon testing to complete mold removal, water damage restoration, and plumbing repair—one trusted Wisconsin team handles it all.',
+      'This site is a free referral service that connects Wisconsin homeowners with independent local contractors for home inspections, mold removal, water damage restoration, and plumbing services.',
   },
   {
     icon: Thermometer,
@@ -198,7 +198,7 @@ const EXTENDED_FAQS = [
   {
     question: 'How do I choose the best home inspector in Madison, WI and South Central Wisconsin?',
     answer:
-      'Look for a state-licensed, unbiased inspector who does not perform repairs or mitigation (preventing any conflict of interest), uses advanced diagnostics like infrared thermal imaging and continuous radon monitors, and provides same-day digital reports. WISCo Inspections is led by Phil Jackson (WI License #3302-106) with a 4.9★ Google rating across 87 verified reviews.',
+      'Look for a licensed, independent local contractor who uses advanced diagnostics like infrared thermal imaging and continuous radon monitors, and provides clear digital reports. Call (608) 642-1112 to be connected with an independent Wisconsin provider.',
   },
   {
     question: 'What is the typical home inspection cost in Madison, WI?',
@@ -273,11 +273,6 @@ export default function HomePage() {
         latitude: 42.8364,
         longitude: -89.0734,
       },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '87',
-      },
     },
   });
 
@@ -310,8 +305,8 @@ export default function HomePage() {
                   <Star key={i} className="h-3.5 w-3.5 fill-gold text-gold" aria-hidden="true" />
                 ))}
               </div>
-              <span className="font-bold text-gold-400">4.9 ★</span>
-              <span className="text-white/80">({REVIEWS_OVERVIEW.totalReviews} Google Reviews)</span>
+              <span className="font-bold text-gold-400">Free Referral Service</span>
+              <span className="text-white/80">· Independent Local Contractors</span>
             </a>
           </div>
 
@@ -493,7 +488,8 @@ export default function HomePage() {
                 inspector and proud owner-operator, I treat every home evaluation as if my own family were buying the property.
               </p>
               <p className="mt-3 text-base leading-relaxed text-ink/75">
-                With over 85+ verified five-star Google reviews and hundreds of residential inspections completed across Madison,
+                With hundreds of residential inspections, mold remediation projects, and water damage restorations
+                handled by independent local contractors across Madison,
                 Edgerton, Janesville, and surrounding communities, my priority is to provide thorough, objective evaluations
                 and clear explanations you can actually understand and use.
               </p>
@@ -540,8 +536,8 @@ export default function HomePage() {
                     <Award className="h-6 w-6" aria-hidden="true" />
                   </span>
                   <div>
-                    <p className="font-extrabold text-navy">4.9 ★ Rating</p>
-                    <p className="text-xs text-ink/70">87 Verified Google Reviews</p>
+                    <p className="font-extrabold text-navy">Free Referral Service</p>
+                    <p className="text-xs text-ink/70">Independent Local Contractors</p>
                   </div>
                 </div>
               </div>
@@ -550,21 +546,16 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. Customer Testimonials (4.9★, 87 Reviews) */}
+      {/* 6. Customer Testimonials */}
       <section className="bg-white py-20 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>
               <div className="inline-flex items-center gap-2 rounded-full border border-brand/20 bg-brand/5 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-brand">
-                <span className="flex text-gold">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-3.5 w-3.5 fill-gold text-gold" aria-hidden="true" />
-                  ))}
-                </span>
-                <span>Verified Google Reviews</span>
+                <span>Client Feedback</span>
               </div>
               <h2 className="mt-3 text-3xl font-bold tracking-tight text-navy sm:text-4xl">
-                4.9 ★ Rating Based on {REVIEWS_OVERVIEW.totalReviews} Real Client Reviews
+                What Wisconsin Homeowners Say
               </h2>
               <p className="mt-3 max-w-2xl text-base text-ink/75">
                 Read authentic, unedited feedback from Wisconsin home buyers, sellers, and families who trusted inspector

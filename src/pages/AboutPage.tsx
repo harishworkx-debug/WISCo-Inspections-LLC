@@ -3,7 +3,6 @@ import CallCtaBand from '@/components/CallCtaBand';
 import PageHero from '@/components/PageHero';
 import CallButton from '@/components/CallButton';
 import { BUSINESS, PHOTOS, SITE_URL } from '@/data/business';
-import { REVIEWS_OVERVIEW } from '@/data/reviews';
 import { usePageMeta } from '@/lib/seo';
 
 const PRINCIPLES = [
@@ -33,7 +32,7 @@ export default function AboutPage() {
   usePageMeta({
     title: 'About Inspector Phil Jackson | WISCo Inspections Wisconsin',
     description:
-      'Learn about Phil Jackson, licensed Wisconsin home inspector #3302-106 at WISCo Inspections, LLC. 4.9★ rating with 87 verified reviews across Madison, Edgerton, and Janesville.',
+      'WISCo Inspections, LLC is a free referral service connecting homeowners with independent local contractors for home inspections, mold removal, water damage restoration, and plumbing across Madison, Edgerton, and Janesville.',
     path: '/about',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -58,11 +57,6 @@ export default function AboutPage() {
             url: SITE_URL,
             hasMap: BUSINESS.mapsUrl,
             sameAs: [BUSINESS.mapsUrl],
-            aggregateRating: {
-              '@type': 'AggregateRating',
-              ratingValue: '4.9',
-              reviewCount: '87',
-            },
           },
         },
       ],
@@ -89,7 +83,7 @@ export default function AboutPage() {
               <Star key={i} className="h-4 w-4 fill-gold text-gold" aria-hidden="true" />
             ))}
           </div>
-          <span>4.9 ★ ({REVIEWS_OVERVIEW.totalReviews} Reviews)</span>
+          <span>Free Local Referral Service</span>
         </a>
       </PageHero>
 
@@ -115,7 +109,7 @@ export default function AboutPage() {
                   <Award className="h-6 w-6 text-gold-600" />
                 </span>
                 <div>
-                  <p className="font-bold text-navy">Wisconsin License #3302-106 · 85+ Five-Star Reviews</p>
+                  <p className="font-bold text-navy">Wisconsin License #3302-106 · Local Contractor Network</p>
                   <p className="text-sm text-ink/70">Top-rated independent home inspector adhering to InterNACHI standards.</p>
                 </div>
               </div>
