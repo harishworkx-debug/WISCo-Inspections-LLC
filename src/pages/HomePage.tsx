@@ -12,7 +12,6 @@ import {
   MapPin,
   ShieldAlert,
   ShieldCheck,
-  Star,
   Thermometer,
   UserCheck,
   Wrench,
@@ -24,7 +23,7 @@ import FaqList from '@/components/FaqList';
 import ServiceCard from '@/components/ServiceCard';
 import { BUSINESS, PHOTOS, SITE_URL } from '@/data/business';
 import { SERVICE_LOCATIONS } from '@/data/locations';
-import { REAL_REVIEWS, REVIEWS_OVERVIEW } from '@/data/reviews';
+import { REAL_REVIEWS } from '@/data/reviews';
 import { HOME_PROCESS, SERVICES } from '@/data/services';
 import { Link } from '@/lib/router';
 import { usePageMeta } from '@/lib/seo';
@@ -300,11 +299,6 @@ export default function HomePage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-navy/80 px-4 py-2 text-sm font-semibold text-white shadow-sm backdrop-blur-sm transition hover:border-gold hover:bg-navy"
             >
-              <div className="flex gap-0.5 text-gold">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-3.5 w-3.5 fill-gold text-gold" aria-hidden="true" />
-                ))}
-              </div>
               <span className="font-bold text-gold-400">Free Referral Service</span>
               <span className="text-white/80">· Independent Local Contractors</span>
             </a>
@@ -569,7 +563,7 @@ export default function HomePage() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border-2 border-brand bg-white px-5 py-2.5 text-sm font-bold text-brand shadow-sm transition hover:bg-brand hover:text-white"
               >
-                Read All {REVIEWS_OVERVIEW.totalReviews} Reviews on Google <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                Read More Reviews on Google <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
               <a
                 href={BUSINESS.mapsUrl}
@@ -580,20 +574,6 @@ export default function HomePage() {
                 Write a Review
               </a>
             </div>
-          </div>
-
-          {/* Popular Google Review Topics */}
-          <div className="mt-8 flex flex-wrap items-center gap-2 border-y border-navy-100 py-4">
-            <span className="text-xs font-bold uppercase tracking-wider text-ink/60">Frequently Mentioned:</span>
-            {REVIEWS_OVERVIEW.topics.map((t) => (
-              <span
-                key={t.label}
-                className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-xs font-semibold text-navy shadow-xs border border-navy-100"
-              >
-                <span>{t.label}</span>
-                <span className="rounded-full bg-navy/10 px-1.5 py-0.5 text-[10px] text-ink/70">{t.count}</span>
-              </span>
-            ))}
           </div>
 
           <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -610,22 +590,13 @@ export default function HomePage() {
                       </div>
                       <div>
                         <p className="font-bold text-navy leading-tight">{r.author}</p>
-                        <p className="text-xs text-ink/60">
-                          {r.isLocalGuide && <span className="font-semibold text-amber-700">Local Guide · </span>}
-                          {r.reviewCountText || 'Verified Review'}
-                        </p>
+                        <p className="text-xs text-ink/60">Verified Customer</p>
                       </div>
                     </div>
                     <span className="text-xs text-ink/50">{r.timeAgo}</span>
                   </div>
 
-                  <div className="mt-4 flex gap-1 text-gold">
-                    {[...Array(r.rating)].map((_, i) => (
-                      <Star key={i} className="h-4 w-4 fill-gold text-gold" aria-hidden="true" />
-                    ))}
-                  </div>
-
-                  <p className="mt-3 text-sm leading-relaxed text-ink/80">"{r.quote}"</p>
+                  <p className="mt-4 text-sm leading-relaxed text-ink/80">"{r.quote}"</p>
                 </div>
 
                 <div className="mt-6 border-t border-navy-100 pt-3">

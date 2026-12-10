@@ -1,4 +1,4 @@
-import { Award, Eye, ListChecks, MessageCircle, ShieldCheck, Star } from 'lucide-react';
+import { Award, Eye, ListChecks, MessageCircle, ShieldCheck } from 'lucide-react';
 import CallCtaBand from '@/components/CallCtaBand';
 import PageHero from '@/components/PageHero';
 import CallButton from '@/components/CallButton';
@@ -78,11 +78,6 @@ export default function AboutPage() {
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-full border-2 border-white/80 px-6 py-4 text-base font-semibold text-white transition hover:bg-white hover:text-navy"
         >
-          <div className="flex gap-0.5 text-gold">
-            {[...Array(5)].map((_, i) => (
-              <Star key={i} className="h-4 w-4 fill-gold text-gold" aria-hidden="true" />
-            ))}
-          </div>
           <span>Free Local Referral Service</span>
         </a>
       </PageHero>

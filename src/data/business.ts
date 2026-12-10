@@ -13,8 +13,6 @@ export const BUSINESS = {
   addressCity: 'Edgerton',
   addressState: 'WI',
   addressZip: '53534',
-  rating: 4.9,
-  reviewCount: 87,
 };
 
 export const MAPS_EMBED_SRC =
