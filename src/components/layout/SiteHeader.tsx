@@ -101,7 +101,13 @@ export default function SiteHeader() {
   const toggleMenu = (menu: Exclude<OpenMenu, null>) =>
     setOpenMenu((current) => (current === menu ? null : menu));
 
-  const serviceLinks = SERVICES.map((service) => ({
+  const TOP_SERVICE_SLUGS = ['mold-remediation', 'water-damage-restoration', 'plumbing-services'];
+  const orderedServices = [
+    ...SERVICES.filter((s) => TOP_SERVICE_SLUGS.includes(s.slug)),
+    ...SERVICES.filter((s) => !TOP_SERVICE_SLUGS.includes(s.slug)),
+  ];
+
+  const serviceLinks = orderedServices.map((service) => ({
     to: `/${service.slug}-${PRIMARY_LOCATION.slug}`,
     label: service.name,
   }));
@@ -119,8 +125,10 @@ export default function SiteHeader() {
             <House className="h-6 w-6" aria-hidden="true" />
           </span>
           <span className="min-w-0 leading-tight">
-            <span className="block truncate text-base font-bold tracking-tight">WISCo Inspections</span>
-            <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-gold-400">LLC · Wisconsin</span>
+            <span className="block truncate text-base font-bold tracking-tight">WISCo Inspections, LLC</span>
+            <span className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-gold-400">
+              Inspections · Mold · Water · Plumbing
+            </span>
           </span>
         </Link>
 
