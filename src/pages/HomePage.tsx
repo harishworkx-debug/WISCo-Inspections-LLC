@@ -197,12 +197,12 @@ const EXTENDED_FAQS = [
   {
     question: 'How do I choose the best home inspector in Madison, WI and South Central Wisconsin?',
     answer:
-      'Look for a licensed, independent local contractor who uses advanced diagnostics like infrared thermal imaging and continuous radon monitors, and provides clear digital reports. Call (608) 642-1112 to be connected with an independent Wisconsin provider.',
+      'Look for a licensed, independent local contractor who uses advanced diagnostics like infrared thermal imaging and continuous radon monitors, and provides clear digital reports. Call (608) 299-9172 to be connected with an independent Wisconsin provider.',
   },
   {
     question: 'What is the typical home inspection cost in Madison, WI?',
     answer:
-      'Home inspection pricing in the Madison area depends on the square footage, age of the property, foundation type (basement vs. crawl space), and any specialized add-ons requested (such as continuous radon testing or mold air sampling). We believe in transparent, upfront quotes with no surprise fees. Call (608) 642-1112 to get an immediate, exact quote for your property.',
+      'Home inspection pricing in the Madison area depends on the square footage, age of the property, foundation type (basement vs. crawl space), and any specialized add-ons requested (such as continuous radon testing or mold air sampling). We believe in transparent, upfront quotes with no surprise fees. Call (608) 299-9172 to get an immediate, exact quote for your property.',
   },
   {
     question: 'What does a home inspection include in Wisconsin?',
@@ -250,13 +250,13 @@ export default function HomePage() {
   usePageMeta({
     title: 'WISCo Inspections, LLC | Home Inspections, Mold Remediation, Water Damage & Plumbing',
     description:
-      'WISCo Inspections, LLC provides professional home inspections, mold removal & remediation, water damage restoration, plumbing repair, and radon testing across Madison and Southern Wisconsin. Call (608) 642-1112.',
+      'WISCo Inspections, LLC provides professional home inspections, mold removal & remediation, water damage restoration, plumbing repair, and radon testing across Madison and Southern Wisconsin. Call (608) 299-9172.',
     path: '/',
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'HomeInspector',
       name: 'WISCo Inspections, LLC',
-      telephone: '+1-608-642-1112',
+      telephone: '+1-608-299-9172',
       url: SITE_URL,
       hasMap: BUSINESS.mapsUrl,
       sameAs: [BUSINESS.mapsUrl],
@@ -946,7 +946,7 @@ export default function HomePage() {
       {/* 10. Strong Contact and Booking Section */}
       <CallCtaBand
         heading="Ready to Schedule Your Wisconsin Home Inspection?"
-        body="Call inspector Phil Jackson at (608) 642-1112 to discuss your property, confirm immediate availability, and receive a prompt quote."
+        body="Call inspector Phil Jackson at (608) 299-9172 to discuss your property, confirm immediate availability, and receive a prompt quote."
       />
     </>
   );

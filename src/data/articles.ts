@@ -436,7 +436,7 @@ export const ARTICLES: Article[] = [
     targetServiceAnchor: 'Schedule a Home Inspection in Madison, WI',
     title: 'How Much Does a Home Inspection Cost in Madison, WI?',
     metaDescription:
-      'What does a home inspection cost in Madison, WI? Learn how square footage, home age, radon testing, and mold sampling affect pricing. Call (608) 642-1112.',
+      'What does a home inspection cost in Madison, WI? Learn how square footage, home age, radon testing, and mold sampling affect pricing. Call (608) 299-9172.',
     readTime: '4 min read',
     targetServiceSlug: 'home-inspection',
     summary:
@@ -460,7 +460,7 @@ export const ARTICLES: Article[] = [
       {
         question: 'How do I get an exact quote for a Madison home?',
         answer:
-          'Call (608) 642-1112 with the property address or approximate square footage for an upfront, flat-rate quote with no hidden fees.',
+          'Call (608) 299-9172 with the property address or approximate square footage for an upfront, flat-rate quote with no hidden fees.',
       },
     ],
   },
@@ -471,7 +471,7 @@ export const ARTICLES: Article[] = [
     targetServiceAnchor: 'Buyer Home Inspection in Wisconsin',
     title: 'What Should You Look for When Buying a Home in Wisconsin?',
     metaDescription:
-      'Essential home inspection checklist for Wisconsin buyers: foundations, freeze-thaw drainage, attics, electrical panels, and radon testing. Call (608) 642-1112.',
+      'Essential home inspection checklist for Wisconsin buyers: foundations, freeze-thaw drainage, attics, electrical panels, and radon testing. Call (608) 299-9172.',
     readTime: '5 min read',
     targetServiceSlug: 'buyer-home-inspection',
     summary:
@@ -641,7 +641,7 @@ export const ARTICLES: Article[] = [
     targetServiceAnchor: 'Schedule Basement Mold & Moisture Testing',
     title: 'What Are Common Signs of Moisture Problems in a Basement?',
     metaDescription:
-      'Spot early signs of basement moisture in Wisconsin homes: efflorescence, musty odors, dampness, and foundation cracks. Schedule an inspection at (608) 642-1112.',
+      'Spot early signs of basement moisture in Wisconsin homes: efflorescence, musty odors, dampness, and foundation cracks. Schedule an inspection at (608) 299-9172.',
     readTime: '4 min read',
     targetServiceSlug: 'mold-testing',
     summary:

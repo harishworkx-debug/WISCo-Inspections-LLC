@@ -11,7 +11,7 @@ export default function ServiceAreasPage() {
   usePageMeta({
     title: 'Home Inspection Service Areas Wisconsin | WISCo Inspections',
     description:
-      'Professional home inspection and environmental testing across 10 South Central Wisconsin communities including Madison, Edgerton, Janesville, Beloit, Stoughton, and Sun Prairie. Call (608) 642-1112.',
+      'Professional home inspection and environmental testing across 10 South Central Wisconsin communities including Madison, Edgerton, Janesville, Beloit, Stoughton, and Sun Prairie. Call (608) 299-9172.',
     path: '/service-areas',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -138,7 +138,7 @@ export default function ServiceAreasPage() {
         </div>
       </section>
 
-      <CallCtaBand heading="Is Your Property in Our Service Area?" body="Call (608) 642-1112 to confirm coverage and schedule your inspection today." />
+      <CallCtaBand heading="Is Your Property in Our Service Area?" body="Call (608) 299-9172 to confirm coverage and schedule your inspection today." />
     </>
   );
 }

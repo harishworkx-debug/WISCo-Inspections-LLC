@@ -89,7 +89,7 @@ export default function ArticlesPage() {
 
       <CallCtaBand
         heading="Have Questions About an Upcoming Inspection?"
-        body="Call inspector Phil Jackson at (608) 642-1112 for direct, honest advice on your property."
+        body="Call inspector Phil Jackson at (608) 299-9172 for direct, honest advice on your property."
       />
     </>
   );

@@ -145,7 +145,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <CallCtaBand heading="Talk Directly with Inspector Phil Jackson" body="Call (608) 642-1112 to discuss your property, get a prompt quote, and schedule your inspection." />
+      <CallCtaBand heading="Talk Directly with Inspector Phil Jackson" body="Call (608) 299-9172 to discuss your property, get a prompt quote, and schedule your inspection." />
     </>
   );
 }

@@ -1,7 +1,7 @@
 # ==============================================================================
 # robots.txt for WISCo Inspections, LLC
 # Website: https://www.wiscoinspections.com/
-# Contact: (608) 642-1112 | Based in Edgerton, serving Southern Wisconsin
+# Contact: (608) 299-9172 | Based in Edgerton, serving Southern Wisconsin
 # ==============================================================================
 
 # Default rule for all web crawlers

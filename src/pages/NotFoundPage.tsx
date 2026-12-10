@@ -29,7 +29,7 @@ export default function NotFoundPage() {
           >
             Back to Homepage
           </Link>
-          <CallButton variant="navy" size="lg" label="Call (608) 642-1112" />
+          <CallButton variant="navy" size="lg" label="Call (608) 299-9172" />
         </div>
       </div>
     </section>

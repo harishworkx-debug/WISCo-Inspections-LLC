@@ -66,7 +66,7 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
           provider: {
             '@type': 'HomeInspector',
             name: BUSINESS.name,
-            telephone: '+1-608-642-1112',
+            telephone: '+1-608-299-9172',
           },
           areaServed: { '@type': 'City', name: `${location.city}, ${location.stateAbbr}` },
         },
@@ -478,7 +478,7 @@ export default function ServiceLocationPage({ service, location }: ServiceLocati
       {/* Direct Call CTA Band */}
       <CallCtaBand
         heading={`Ready to Schedule Your Inspection in ${location.city}?`}
-        body={`Call inspector Phil Jackson at (608) 642-1112 to discuss your property, check availability, and receive a prompt quote.`}
+        body={`Call inspector Phil Jackson at (608) 299-9172 to discuss your property, check availability, and receive a prompt quote.`}
       />
     </>
   );

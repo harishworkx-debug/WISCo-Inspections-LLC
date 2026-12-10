@@ -45,7 +45,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.outdoorInspector, alt: 'Home inspector with a clipboard performing an outdoor property inspection' },
     seoTitle: 'Professional Home Inspection | WISCo Inspections, LLC',
     metaDescription:
-      'Professional home inspection covering roof, foundation, electrical, plumbing, HVAC, attic, and more. Call WISCo Inspections at (608) 642-1112.',
+      'Professional home inspection covering roof, foundation, electrical, plumbing, HVAC, attic, and more. Call WISCo Inspections at (608) 299-9172.',
     summary:
       'A thorough visual evaluation of the accessible systems and components of a residential property, with clear findings you can use to make an informed decision.',
     overview: [
@@ -110,7 +110,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.buyerKeys, alt: 'Family receiving the keys to their new home from a real estate agent' },
     seoTitle: 'Buyer Home Inspection | WISCo Inspections, LLC',
     metaDescription:
-      'Buyer home inspection to understand a property’s condition, visible defects, and major systems before you buy. Call (608) 642-1112.',
+      'Buyer home inspection to understand a property’s condition, visible defects, and major systems before you buy. Call (608) 299-9172.',
     summary:
       'An inspection tailored for homebuyers, focused on discovering safety hazards, major defects, and deferred maintenance before you finalize your purchase.',
     overview: [
@@ -169,7 +169,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.checklist, alt: 'Hands holding a home inspection checklist on a clipboard' },
     seoTitle: 'Pre-Listing Inspection for Home Sellers | WISCo Inspections, LLC',
     metaDescription:
-      'Pre-listing home inspection for sellers who want to understand their home’s condition before listing. Call WISCo Inspections at (608) 642-1112.',
+      'Pre-listing home inspection for sellers who want to understand their home’s condition before listing. Call WISCo Inspections at (608) 299-9172.',
     summary:
       'A proactive inspection for homeowners preparing to sell, identifying repair needs in advance to avoid last-minute surprises during buyer negotiations.',
     overview: [
@@ -228,7 +228,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.safetyDevices, alt: 'Smart home safety devices including a smoke detector and camera' },
     seoTitle: 'Certified Radon Testing | WISCo Inspections, LLC',
     metaDescription:
-      'Professional continuous radon testing in Edgerton and Southern Wisconsin. Accurate measurements for home sales and family safety. Call (608) 642-1112.',
+      'Professional continuous radon testing in Edgerton and Southern Wisconsin. Accurate measurements for home sales and family safety. Call (608) 299-9172.',
     summary:
       'Accurate radon gas measurement using calibrated testing equipment, helping you protect your family and meet real estate transaction requirements.',
     overview: [
@@ -291,7 +291,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.wallMoisture, alt: 'Close-up of a weathered wall showing cracks and moisture staining' },
     seoTitle: 'Mold Testing & Professional Mold Inspection | WISCo Inspections, LLC',
     metaDescription:
-      'Looking for mold testing near you? WISCo Inspections provides professional mold inspection, black mold air spore sampling, and moisture diagnostics in Southern Wisconsin. Call (608) 642-1112.',
+      'Looking for mold testing near you? WISCo Inspections provides professional mold inspection, black mold air spore sampling, and moisture diagnostics in Southern Wisconsin. Call (608) 299-9172.',
     summary:
       'Targeted inspection and laboratory air/surface sampling to identify hidden mold growth, spore concentrations, and moisture causes.',
     overview: [
@@ -354,7 +354,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.basement, alt: 'Unfinished basement inspection showing concrete foundation walls and floor joists' },
     seoTitle: 'Basement & Crawl Space Inspection | WISCo Inspections, LLC',
     metaDescription:
-      'Comprehensive foundation, moisture, and crawl space inspection in Wisconsin. Evaluating structural integrity, efflorescence, and sump pumps. Call (608) 642-1112.',
+      'Comprehensive foundation, moisture, and crawl space inspection in Wisconsin. Evaluating structural integrity, efflorescence, and sump pumps. Call (608) 299-9172.',
     summary:
       'A specialized assessment of foundation walls, structural posts, crawl space vapor barriers, sump pumps, and signs of water infiltration.',
     overview: [
@@ -412,7 +412,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.attic, alt: 'Home inspector inspecting attic insulation, trusses, and ventilation with a flashlight' },
     seoTitle: 'Attic & Roof Structure Inspection | WISCo Inspections, LLC',
     metaDescription:
-      'Thorough attic and roof framing inspection in Wisconsin. Evaluating roof ventilation, insulation depth, ice dam risk, and framing integrity. Call (608) 642-1112.',
+      'Thorough attic and roof framing inspection in Wisconsin. Evaluating roof ventilation, insulation depth, ice dam risk, and framing integrity. Call (608) 299-9172.',
     summary:
       'Detailed evaluation of attic ventilation, insulation depth, roof framing, and moisture barriers to prevent ice dams, heat loss, and structural decay.',
     overview: [
@@ -471,7 +471,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.electrical, alt: 'Electrician inspecting a circuit breaker panel with diagnostic equipment' },
     seoTitle: 'Electrical System Inspection | WISCo Inspections, LLC',
     metaDescription:
-      'Safety inspection of electrical panels, circuit breakers, grounding, and wiring. Identify outdated or hazardous electrical components. Call (608) 642-1112.',
+      'Safety inspection of electrical panels, circuit breakers, grounding, and wiring. Identify outdated or hazardous electrical components. Call (608) 299-9172.',
     summary:
       'A focused electrical safety evaluation covering service panels, circuit breaker sizing, grounding rods, GFCI/AFCI protection, and wiring conditions.',
     overview: [
@@ -530,7 +530,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.doorframe, alt: 'Thermal imaging camera evaluating heat loss around window and door frames' },
     seoTitle: 'Thermal Imaging & Infrared Inspection | WISCo Inspections, LLC',
     metaDescription:
-      'Non-invasive infrared thermal imaging to identify hidden moisture leaks, missing insulation, and overheating electrical components. Call (608) 642-1112.',
+      'Non-invasive infrared thermal imaging to identify hidden moisture leaks, missing insulation, and overheating electrical components. Call (608) 299-9172.',
     summary:
       'State-of-the-art infrared camera technology to reveal hidden moisture leaks, energy loss, missing insulation, and electrical hotspots behind walls.',
     overview: [
@@ -588,7 +588,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.heroInspector, alt: 'Home inspector checking construction finishing, framing, and fixtures in a new home' },
     seoTitle: '11-Month Builder Warranty Inspection | WISCo Inspections, LLC',
     metaDescription:
-      'Independent 11-month warranty inspection for new construction homes in Wisconsin. Catch builder defects before your 1-year warranty expires. Call (608) 642-1112.',
+      'Independent 11-month warranty inspection for new construction homes in Wisconsin. Catch builder defects before your 1-year warranty expires. Call (608) 299-9172.',
     summary:
       'An independent evaluation for newly built homes approaching their one-year anniversary, providing an itemized punch list for your builder warranty claim.',
     overview: [
@@ -654,7 +654,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.moldSpores, alt: 'Mold remediation and safe containment treatment in Wisconsin' },
     seoTitle: 'Mold Removal & Remediation in Wisconsin | WISCo Inspections, LLC',
     metaDescription:
-      'Complete mold removal and remediation services in Southern Wisconsin. Safe containment, HEPA air filtration, and structural drying by WISCo Inspections, LLC. Call (608) 642-1112.',
+      'Complete mold removal and remediation services in Southern Wisconsin. Safe containment, HEPA air filtration, and structural drying by WISCo Inspections, LLC. Call (608) 299-9172.',
     summary:
       'Full-service physical mold removal, containment, HEPA air scrubbing, and anti-microbial treatment to safely eliminate indoor mold growth.',
     overview: [
@@ -662,7 +662,7 @@ export const SERVICES: ServiceContent[] = [
       'WISCo Inspections, LLC handles the entire process—from initial moisture mapping and lab testing to containment setup, HEPA air scrubbing, safe material removal, and preventative treatment.',
     ],
     localIntro:
-      'Need reliable mold removal or remediation in Edgerton, Madison, Janesville, or Southern Wisconsin? Call WISCo Inspections, LLC at (608) 642-1112 for prompt assessment and remediation.',
+      'Need reliable mold removal or remediation in Edgerton, Madison, Janesville, or Southern Wisconsin? Call WISCo Inspections, LLC at (608) 299-9172 for prompt assessment and remediation.',
     covers: [
       'Physical containment barriers and negative air pressure setup',
       'HEPA air scrubbing and spore filtration',
@@ -714,7 +714,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.basement, alt: 'Basement water damage restoration and structural drying' },
     seoTitle: 'Water Damage Restoration & Extraction | WISCo Inspections, LLC',
     metaDescription:
-      'Fast water damage restoration, emergency water extraction, and structural drying in Southern Wisconsin. Prevent mold and structural damage. Call (608) 642-1112.',
+      'Fast water damage restoration, emergency water extraction, and structural drying in Southern Wisconsin. Prevent mold and structural damage. Call (608) 299-9172.',
     summary:
       'Rapid water extraction, commercial dehumidification, and structural drying for flooded basements, burst pipes, and storm water intrusion.',
     overview: [
@@ -722,7 +722,7 @@ export const SERVICES: ServiceContent[] = [
       'WISCo Inspections, LLC provides complete water damage restoration—removing standing water, drying subfloors and wall cavities, and monitoring moisture levels until your home is dry.',
     ],
     localIntro:
-      'Dealing with a flooded basement, sump pump failure, or burst pipe in Southern Wisconsin? Call WISCo Inspections, LLC at (608) 642-1112 for fast water damage restoration.',
+      'Dealing with a flooded basement, sump pump failure, or burst pipe in Southern Wisconsin? Call WISCo Inspections, LLC at (608) 299-9172 for fast water damage restoration.',
     covers: [
       'Emergency standing water extraction and wet-vac removal',
       'High-velocity air movers and commercial dehumidifier placement',
@@ -768,7 +768,7 @@ export const SERVICES: ServiceContent[] = [
     image: { src: PHOTOS.doorframe, alt: 'Residential plumbing and leak repair services in Wisconsin' },
     seoTitle: 'Plumbing & Leak Repair Services in Wisconsin | WISCo Inspections, LLC',
     metaDescription:
-      'Reliable residential plumbing, leak detection, pipe repair, and sump pump services in Edgerton, Madison, Janesville & Southern WI. Call WISCo Inspections at (608) 642-1112.',
+      'Reliable residential plumbing, leak detection, pipe repair, and sump pump services in Edgerton, Madison, Janesville & Southern WI. Call WISCo Inspections at (608) 299-9172.',
     summary:
       'Residential plumbing diagnostics, leak repair, pipe replacement, sump pump installation, and water heater service to keep your home dry and safe.',
     overview: [
@@ -776,7 +776,7 @@ export const SERVICES: ServiceContent[] = [
       'WISCo Inspections, LLC provides dependable residential plumbing services—from locating and repairing active supply or drain leaks to servicing sump pumps and fixtures.',
     ],
     localIntro:
-      'Need a trusted plumber for leak repair, sump pump service, or pipe replacement in Edgerton, Madison, or Janesville? Call WISCo Inspections, LLC at (608) 642-1112.',
+      'Need a trusted plumber for leak repair, sump pump service, or pipe replacement in Edgerton, Madison, or Janesville? Call WISCo Inspections, LLC at (608) 299-9172.',
     covers: [
       'Water supply line and drain pipe leak detection and repair',
       'Sump pump, check valve, and battery-backup installation & service',

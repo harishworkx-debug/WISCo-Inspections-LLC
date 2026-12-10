@@ -3,8 +3,8 @@ export const SITE_URL = 'https://www.wiscoinspections.com';
 export const BUSINESS = {
   name: 'WISCo Inspections, LLC',
   shortName: 'WISCo Inspections',
-  phoneDisplay: '(608) 642-1112',
-  phoneHref: 'tel:+16086421112',
+  phoneDisplay: '(608) 299-9172',
+  phoneHref: 'tel:+16082999172',
   mapsUrl: 'https://maps.app.goo.gl/Q5MwGDQZFwL4dyME9',
   websiteUrl: 'https://www.wiscoinspections.com/',
   state: 'Wisconsin',

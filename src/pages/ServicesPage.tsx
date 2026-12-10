@@ -25,7 +25,7 @@ export default function ServicesPage() {
   usePageMeta({
     title: 'Home Inspection Services Wisconsin | WISCo Inspections',
     description:
-      'Professional home inspection and testing services in Wisconsin. Buyer inspections, pre-listing, certified radon testing, diagnostic mold testing, electrical, basement, attic, thermal imaging & builder warranty inspections. Call (608) 642-1112.',
+      'Professional home inspection and testing services in Wisconsin. Buyer inspections, pre-listing, certified radon testing, diagnostic mold testing, electrical, basement, attic, thermal imaging & builder warranty inspections. Call (608) 299-9172.',
     path: '/services',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -264,7 +264,7 @@ export default function ServicesPage() {
 
       <CallCtaBand
         heading="Not Sure Which Inspection You Need?"
-        body="Call inspector Phil Jackson at (608) 642-1112 and we will help you choose the right inspection scope for your property."
+        body="Call inspector Phil Jackson at (608) 299-9172 and we will help you choose the right inspection scope for your property."
       />
     </>
   );

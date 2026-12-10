@@ -9,7 +9,7 @@ export default function ContactPage() {
   usePageMeta({
     title: 'Contact WISCo Inspections | Schedule a Wisconsin Home Inspection',
     description:
-      'Contact licensed Wisconsin home inspector Phil Jackson at WISCo Inspections, LLC. Call (608) 642-1112 for prompt scheduling across Madison, Edgerton, Janesville, and Southern WI.',
+      'Contact licensed Wisconsin home inspector Phil Jackson at WISCo Inspections, LLC. Call (608) 299-9172 for prompt scheduling across Madison, Edgerton, Janesville, and Southern WI.',
     path: '/contact',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -19,7 +19,7 @@ export default function ContactPage() {
       mainEntity: {
         '@type': 'HomeInspector',
         name: BUSINESS.name,
-        telephone: '+1-608-642-1112',
+        telephone: '+1-608-299-9172',
         url: SITE_URL,
         hasMap: BUSINESS.mapsUrl,
         sameAs: [BUSINESS.mapsUrl],
